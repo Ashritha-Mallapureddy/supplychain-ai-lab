@@ -1,0 +1,184 @@
+[
+  {
+    "id": "rhine",
+    "n": 1,
+    "title": "Rhine low water",
+    "tag": "Real event",
+    "when": "Aug 2026",
+    "one": "The Kaub gauge hits a record low and barges cannot carry full loads.",
+    "firm": "Practice company (invented): CoolAir GmbH in Mannheim. A barge with 6,000 compressors is held near Koblenz. Stock at the plant lasts 4 days.",
+    "news": {
+      "kind": "real",
+      "outlet": "Reuters, via Euronext",
+      "date": "12 Aug 2026",
+      "head": "Low Rhine levels disrupt German industry",
+      "sum": "Water at the Kaub gauge fell to a record low of 6 cm on 14 August. Covestro and BASF declared force majeure on some products, and Evonik moved freight to rail and road.",
+      "links": [
+        [
+          "Read the report",
+          "https://live.euronext.com/en/financial-news/low-rhine-levels-disrupting-german-industry"
+        ],
+        [
+          "Kaub gauge story",
+          "https://www.freightperspectives.com/p/rhine-water-levels-kaub-road-freight"
+        ]
+      ]
+    },
+    "happened": "Barges on the Rhine must load much less, or stop, when the water is this low. The river is the main route for chemicals, fuel and heavy parts into southern Germany, so plants and customers feel it within days.",
+    "llm": [
+      "Reads the carrier notice, the water-level bulletin, your contract and the stock report together",
+      "Answers “which orders run out first?” in plain language",
+      "Turns emails from five carriers into one comparison table"
+    ],
+    "gen": [
+      "Drafts recovery options: rail, truck or a split shipment",
+      "Writes the quote request to carriers",
+      "Writes the delay update for customers"
+    ],
+    "who": "The planner approves. The ERP and optimiser confirm stock and capacity. The AI can be wrong, so check its numbers."
+  },
+  {
+    "id": "port",
+    "n": 2,
+    "title": "Port strike in Hamburg",
+    "tag": "Real event",
+    "when": "Aug and Sep 2026",
+    "one": "Dock workers stop container handling at German seaports.",
+    "firm": "Practice company (invented): Hanse Home GmbH in Hanover. 40 containers of spring stock are due at Hamburg. Three stores run empty in 8 days.",
+    "news": {
+      "kind": "real",
+      "outlet": "Kuehne+Nagel news, and Maritime Executive",
+      "date": "Aug and Sep 2026",
+      "head": "Warning strikes at German seaports",
+      "sum": "The union ver.di called a 24-hour warning strike from the night shift on 17 August at more than a dozen port companies, including Hamburg’s HHLA and Eurogate container terminals. A further 48-hour warning strike was announced for 2 to 4 September.",
+      "links": [
+        [
+          "Strike of 17 August",
+          "https://mykn.kuehne-nagel.com/news/article/german-port-wage-dispute-escalates-as"
+        ],
+        [
+          "48-hour strike",
+          "https://maritime-executive.com/article/northern-europe-ports-brace-for-labor-strikes-this-week"
+        ]
+      ]
+    },
+    "happened": "When container terminals stop, ships wait, boxes pile up and trucks and trains queue. Even after the strike ends, the backlog takes days to clear. Other German ports were on strike too, so switching port is not a simple fix.",
+    "llm": [
+      "Reads terminal notices, carrier advisories and shipping emails",
+      "Lists which containers are affected and when they may clear",
+      "Checks delivery contracts for penalty clauses"
+    ],
+    "gen": [
+      "Drafts updates to stores and customers",
+      "Writes rebooking requests to haulers",
+      "Writes a plain summary for management"
+    ],
+    "who": "The logistics lead approves any rerouting after checking cost and capacity. The AI suggests, a person decides."
+  },
+  {
+    "id": "chips",
+    "n": 3,
+    "title": "Chip export stop",
+    "tag": "Real event",
+    "when": "Oct 2025",
+    "one": "A dispute over one chipmaker threatens car parts in Germany.",
+    "firm": "Practice company (invented): Rheinwerk Antriebe, a Tier-1 supplier in Lower Saxony. It buys one control chip from a single source and has 10 days of stock.",
+    "news": {
+      "kind": "real",
+      "outlet": "Al Jazeera, citing Reuters and Bloomberg",
+      "date": "24 Oct 2025",
+      "head": "Bosch warns production at risk as Nexperia dispute hits suppliers",
+      "sum": "China banned exports of Nexperia’s finished products after the Dutch government took control of the company. Bosch said it was struggling at sites including Salzgitter and Ansbach, and Volkswagen said short-term impacts could not be ruled out.",
+      "links": [
+        [
+          "Read the report",
+          "https://www.aljazeera.com/economy/2025/10/24/bosch-warns-production-at-risk-as-nexperia-dispute-hits-auto-suppliers"
+        ]
+      ]
+    },
+    "happened": "One small chip can stop a whole car. Carmakers rarely buy it directly, so the risk hides in the second and third tier of the supply chain until the parts stop arriving.",
+    "llm": [
+      "Scans bills of materials to find every product that uses the affected chip",
+      "Summarises supplier emails and export notices",
+      "Finds similar parts in your part database"
+    ],
+    "gen": [
+      "Drafts requests to alternative suppliers",
+      "Drafts a clear warning to customers",
+      "Writes the management summary"
+    ],
+    "who": "Engineers must approve any replacement part. Purchasing decides price. The AI never signs off a part."
+  },
+  {
+    "id": "cyber",
+    "n": 4,
+    "title": "Cyberattack at a customer",
+    "tag": "Real event",
+    "when": "Sep 2025",
+    "one": "A customer’s IT goes down and orders stop, and suppliers feel it.",
+    "firm": "Practice company (invented): Neckar Auspuff GmbH, a supplier of exhaust parts. Its biggest carmaker customer has no working systems. Orders and delivery messages have stopped.",
+    "news": {
+      "kind": "real",
+      "outlet": "Bloomberg",
+      "date": "16 Sep 2025",
+      "head": "Jaguar Land Rover cyberattack fallout spreads to suppliers",
+      "sum": "A cyberattack that began on 1 September stopped Jaguar Land Rover’s factories. German supplier Eberspächer suspended production at its plant in Nitra, Slovakia, because its customer could not take parts.",
+      "links": [
+        [
+          "Read the report",
+          "https://www.bloomberg.com/news/articles/2025-09-16/jaguar-land-rover-cyberattack-fallout-spreads-to-suppliers"
+        ]
+      ]
+    },
+    "happened": "The company that was hit shut its own systems down to stop the spread. Its suppliers then had parts, trucks and people, but no orders and no way to deliver. The shutdown lasted close to a month.",
+    "llm": [
+      "Notices that messages and call-offs have gone quiet, and summarises what is known from many channels",
+      "Checks contracts for what you owe if the customer stops calling off",
+      "Sorts open purchase orders by supplier and urgency"
+    ],
+    "gen": [
+      "Drafts a holding message to the customer contact",
+      "Drafts an internal update and a plan for stock and short-time work",
+      "Drafts messages to your own suppliers"
+    ],
+    "who": "Security and management decide. Never give an AI tool access to compromised systems. Attackers also use AI for convincing fake emails, so confirm unusual requests by phone."
+  },
+  {
+    "id": "redsea",
+    "n": 5,
+    "title": "Red Sea detour",
+    "tag": "Real event",
+    "when": "Feb 2026",
+    "one": "Ships sail around Africa again, and arrivals in Hamburg slip.",
+    "firm": "Practice company (invented): Bavaria Bike Parts GmbH imports from Asia via Hamburg. Spring season starts in 6 weeks. Some containers are on the longer route.",
+    "news": {
+      "kind": "real",
+      "outlet": "gCaptain, and Hapag-Lloyd",
+      "date": "27 Feb 2026",
+      "head": "Red Sea comeback falters as Maersk diverts ships back around the Cape",
+      "sum": "Less than a month after limited Red Sea transits restarted, Maersk again rerouted selected services around the Cape of Good Hope. Hamburg-based Hapag-Lloyd announced that its IMX service would also sail via the Cape.",
+      "links": [
+        [
+          "gCaptain report",
+          "https://gcaptain.com/red-sea-comeback-falters-as-maersk-diverts-ships-back-around-cape"
+        ],
+        [
+          "Hapag-Lloyd notice",
+          "https://www.hapag-lloyd.com/en/services-information/news/2026/02/imx-service-rerouted-via-cape-of-good-hope.html"
+        ]
+      ]
+    },
+    "happened": "Going around Africa instead of through the Suez Canal adds days or weeks to every Asia to Europe trip. Schedules become unreliable, rates change often, and carriers swap routes at short notice.",
+    "llm": [
+      "Reads carrier notices and schedule changes, and flags which of your shipments are rerouted",
+      "Compares new arrival dates with the dates you need stock",
+      "Summarises rate changes across carriers"
+    ],
+    "gen": [
+      "Drafts customer updates with honest date ranges",
+      "Drafts the revised supply plan for review",
+      "Writes negotiation emails to carriers and suppliers"
+    ],
+    "who": "The planner owns lead times and safety stock. The planning system calculates, the AI explains and drafts."
+  }
+]

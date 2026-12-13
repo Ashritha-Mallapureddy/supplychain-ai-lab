@@ -1,0 +1,1614 @@
+{
+  "scenarios": [
+    {
+      "id": "rhine",
+      "n": 1,
+      "title": "Rhine low water",
+      "tag": "Real event",
+      "when": "Aug 2026",
+      "one": "The Kaub gauge hits a record low and barges cannot carry full loads.",
+      "firm": "Practice company (invented): CoolAir GmbH in Mannheim. A barge with 6,000 compressors is held near Koblenz. Stock at the plant lasts 4 days.",
+      "news": {
+        "kind": "real",
+        "outlet": "Reuters, via Euronext",
+        "date": "12 Aug 2026",
+        "head": "Low Rhine levels disrupt German industry",
+        "sum": "Water at the Kaub gauge fell to a record low of 6 cm on 14 August. Covestro and BASF declared force majeure on some products, and Evonik moved freight to rail and road.",
+        "links": [
+          [
+            "Read the report",
+            "https://live.euronext.com/en/financial-news/low-rhine-levels-disrupting-german-industry"
+          ],
+          [
+            "Kaub gauge story",
+            "https://www.freightperspectives.com/p/rhine-water-levels-kaub-road-freight"
+          ]
+        ]
+      },
+      "happened": "Barges on the Rhine must load much less, or stop, when the water is this low. The river is the main route for chemicals, fuel and heavy parts into southern Germany, so plants and customers feel it within days.",
+      "llm": [
+        "Reads the carrier notice, the water-level bulletin, your contract and the stock report together",
+        "Answers “which orders run out first?” in plain language",
+        "Turns emails from five carriers into one comparison table"
+      ],
+      "gen": [
+        "Drafts recovery options: rail, truck or a split shipment",
+        "Writes the quote request to carriers",
+        "Writes the delay update for customers"
+      ],
+      "who": "The planner approves. The ERP and optimiser confirm stock and capacity. The AI can be wrong, so check its numbers."
+    },
+    {
+      "id": "port",
+      "n": 2,
+      "title": "Port strike in Hamburg",
+      "tag": "Real event",
+      "when": "Aug and Sep 2026",
+      "one": "Dock workers stop container handling at German seaports.",
+      "firm": "Practice company (invented): Hanse Home GmbH in Hanover. 40 containers of spring stock are due at Hamburg. Three stores run empty in 8 days.",
+      "news": {
+        "kind": "real",
+        "outlet": "Kuehne+Nagel news, and Maritime Executive",
+        "date": "Aug and Sep 2026",
+        "head": "Warning strikes at German seaports",
+        "sum": "The union ver.di called a 24-hour warning strike from the night shift on 17 August at more than a dozen port companies, including Hamburg’s HHLA and Eurogate container terminals. A further 48-hour warning strike was announced for 2 to 4 September.",
+        "links": [
+          [
+            "Strike of 17 August",
+            "https://mykn.kuehne-nagel.com/news/article/german-port-wage-dispute-escalates-as"
+          ],
+          [
+            "48-hour strike",
+            "https://maritime-executive.com/article/northern-europe-ports-brace-for-labor-strikes-this-week"
+          ]
+        ]
+      },
+      "happened": "When container terminals stop, ships wait, boxes pile up and trucks and trains queue. Even after the strike ends, the backlog takes days to clear. Other German ports were on strike too, so switching port is not a simple fix.",
+      "llm": [
+        "Reads terminal notices, carrier advisories and shipping emails",
+        "Lists which containers are affected and when they may clear",
+        "Checks delivery contracts for penalty clauses"
+      ],
+      "gen": [
+        "Drafts updates to stores and customers",
+        "Writes rebooking requests to haulers",
+        "Writes a plain summary for management"
+      ],
+      "who": "The logistics lead approves any rerouting after checking cost and capacity. The AI suggests, a person decides."
+    },
+    {
+      "id": "chips",
+      "n": 3,
+      "title": "Chip export stop",
+      "tag": "Real event",
+      "when": "Oct 2025",
+      "one": "A dispute over one chipmaker threatens car parts in Germany.",
+      "firm": "Practice company (invented): Rheinwerk Antriebe, a Tier-1 supplier in Lower Saxony. It buys one control chip from a single source and has 10 days of stock.",
+      "news": {
+        "kind": "real",
+        "outlet": "Al Jazeera, citing Reuters and Bloomberg",
+        "date": "24 Oct 2025",
+        "head": "Bosch warns production at risk as Nexperia dispute hits suppliers",
+        "sum": "China banned exports of Nexperia’s finished products after the Dutch government took control of the company. Bosch said it was struggling at sites including Salzgitter and Ansbach, and Volkswagen said short-term impacts could not be ruled out.",
+        "links": [
+          [
+            "Read the report",
+            "https://www.aljazeera.com/economy/2025/10/24/bosch-warns-production-at-risk-as-nexperia-dispute-hits-auto-suppliers"
+          ]
+        ]
+      },
+      "happened": "One small chip can stop a whole car. Carmakers rarely buy it directly, so the risk hides in the second and third tier of the supply chain until the parts stop arriving.",
+      "llm": [
+        "Scans bills of materials to find every product that uses the affected chip",
+        "Summarises supplier emails and export notices",
+        "Finds similar parts in your part database"
+      ],
+      "gen": [
+        "Drafts requests to alternative suppliers",
+        "Drafts a clear warning to customers",
+        "Writes the management summary"
+      ],
+      "who": "Engineers must approve any replacement part. Purchasing decides price. The AI never signs off a part."
+    },
+    {
+      "id": "cyber",
+      "n": 4,
+      "title": "Cyberattack at a customer",
+      "tag": "Real event",
+      "when": "Sep 2025",
+      "one": "A customer’s IT goes down and orders stop, and suppliers feel it.",
+      "firm": "Practice company (invented): Neckar Auspuff GmbH, a supplier of exhaust parts. Its biggest carmaker customer has no working systems. Orders and delivery messages have stopped.",
+      "news": {
+        "kind": "real",
+        "outlet": "Bloomberg",
+        "date": "16 Sep 2025",
+        "head": "Jaguar Land Rover cyberattack fallout spreads to suppliers",
+        "sum": "A cyberattack that began on 1 September stopped Jaguar Land Rover’s factories. German supplier Eberspächer suspended production at its plant in Nitra, Slovakia, because its customer could not take parts.",
+        "links": [
+          [
+            "Read the report",
+            "https://www.bloomberg.com/news/articles/2025-09-16/jaguar-land-rover-cyberattack-fallout-spreads-to-suppliers"
+          ]
+        ]
+      },
+      "happened": "The company that was hit shut its own systems down to stop the spread. Its suppliers then had parts, trucks and people, but no orders and no way to deliver. The shutdown lasted close to a month.",
+      "llm": [
+        "Notices that messages and call-offs have gone quiet, and summarises what is known from many channels",
+        "Checks contracts for what you owe if the customer stops calling off",
+        "Sorts open purchase orders by supplier and urgency"
+      ],
+      "gen": [
+        "Drafts a holding message to the customer contact",
+        "Drafts an internal update and a plan for stock and short-time work",
+        "Drafts messages to your own suppliers"
+      ],
+      "who": "Security and management decide. Never give an AI tool access to compromised systems. Attackers also use AI for convincing fake emails, so confirm unusual requests by phone."
+    },
+    {
+      "id": "redsea",
+      "n": 5,
+      "title": "Red Sea detour",
+      "tag": "Real event",
+      "when": "Feb 2026",
+      "one": "Ships sail around Africa again, and arrivals in Hamburg slip.",
+      "firm": "Practice company (invented): Bavaria Bike Parts GmbH imports from Asia via Hamburg. Spring season starts in 6 weeks. Some containers are on the longer route.",
+      "news": {
+        "kind": "real",
+        "outlet": "gCaptain, and Hapag-Lloyd",
+        "date": "27 Feb 2026",
+        "head": "Red Sea comeback falters as Maersk diverts ships back around the Cape",
+        "sum": "Less than a month after limited Red Sea transits restarted, Maersk again rerouted selected services around the Cape of Good Hope. Hamburg-based Hapag-Lloyd announced that its IMX service would also sail via the Cape.",
+        "links": [
+          [
+            "gCaptain report",
+            "https://gcaptain.com/red-sea-comeback-falters-as-maersk-diverts-ships-back-around-cape"
+          ],
+          [
+            "Hapag-Lloyd notice",
+            "https://www.hapag-lloyd.com/en/services-information/news/2026/02/imx-service-rerouted-via-cape-of-good-hope.html"
+          ]
+        ]
+      },
+      "happened": "Going around Africa instead of through the Suez Canal adds days or weeks to every Asia to Europe trip. Schedules become unreliable, rates change often, and carriers swap routes at short notice.",
+      "llm": [
+        "Reads carrier notices and schedule changes, and flags which of your shipments are rerouted",
+        "Compares new arrival dates with the dates you need stock",
+        "Summarises rate changes across carriers"
+      ],
+      "gen": [
+        "Drafts customer updates with honest date ranges",
+        "Drafts the revised supply plan for review",
+        "Writes negotiation emails to carriers and suppliers"
+      ],
+      "who": "The planner owns lead times and safety stock. The planning system calculates, the AI explains and drafts."
+    }
+  ],
+  "roles": {
+    "planner": "Supply planner",
+    "proc": "Procurement manager",
+    "log": "Logistics coordinator",
+    "wh": "Warehouse manager",
+    "svc": "Customer service",
+    "demand": "Demand planner",
+    "prod": "Production manager",
+    "qual": "Quality manager",
+    "fin": "Finance controller",
+    "cust": "Customs and trade compliance",
+    "sales": "Sales and account manager",
+    "sust": "Sustainability manager",
+    "data": "Supply chain data analyst",
+    "ops": "Operations manager",
+    "fwd": "Freight forwarder",
+    "buyer": "Retail buyer"
+  },
+  "role_jobs": {
+    "planner": {
+      "before": "Rebuild the weekly plan in Excel from several reports and emails.",
+      "after": "AI summarises the reports and flags what changed. You decide the plan in your planning system.",
+      "prompts": [
+        "Here is this week’s stock report and the open orders: [paste]. List the five orders most likely to run short and explain why.",
+        "Draft three options for a 5-day supplier delay and list what must be checked for each."
+      ],
+      "keep": "Final quantities and dates. The planning system calculates, you approve."
+    },
+    "proc": {
+      "before": "Read long contracts and compare quotes by hand.",
+      "after": "AI pulls out key clauses and lines up quotes. You negotiate and sign.",
+      "prompts": [
+        "Read this supplier contract [paste] and list the delay, force majeure and price-change clauses in a table.",
+        "Compare these three quotes on price, lead time and risk. Show a table and say what information is missing."
+      ],
+      "keep": "Negotiation and signing. Ask legal to confirm what a clause means."
+    },
+    "log": {
+      "before": "Phone carriers one by one and watch several tracking portals.",
+      "after": "AI reads carrier notices, sorts shipments by delay risk and drafts messages.",
+      "prompts": [
+        "From these carrier notices [paste], list which shipments may arrive late and any new expected dates.",
+        "Draft a short, polite request to the carrier for rail or truck options on [route], with our deadline."
+      ],
+      "keep": "Booking and spending. An AI should never book on its own."
+    },
+    "wh": {
+      "before": "Plan docks and shifts from a spreadsheet, and answer drivers by phone.",
+      "after": "AI turns arrival lists into a draft dock plan and drafts slot messages for drivers.",
+      "prompts": [
+        "Here is the arrival list [paste]. Suggest an hourly dock schedule and point out the peaks.",
+        "Write a clear message for drivers about new arrival slots, in English and German."
+      ],
+      "keep": "Safety, labour rules and the final shift plan."
+    },
+    "svc": {
+      "before": "Write every delay email by hand.",
+      "after": "AI drafts honest, consistent replies from real shipment status. The team checks tone and promises.",
+      "prompts": [
+        "Using this shipment status [paste], write a short honest delay email to a retailer. Make no promise we cannot keep.",
+        "Summarise these 20 customer emails into the 5 most common questions."
+      ],
+      "keep": "Promises and exceptions. A person owns every date given to a customer."
+    },
+    "demand": {
+      "before": "Update the forecast in a spreadsheet and chase sales for their numbers.",
+      "after": "AI reads sales notes, promotions and news, and lists what may change demand. The forecasting tool calculates, you decide.",
+      "prompts": [
+        "Here are this month’s sales notes and promotions [paste]. List the five events most likely to change demand and why.",
+        "Draft five questions I should ask sales to test the forecast for [product group]."
+      ],
+      "keep": "The final forecast number and the assumptions behind it."
+    },
+    "prod": {
+      "before": "Rebuild the production plan by hand when a part is late.",
+      "after": "AI summarises shortages and drafts re-sequencing options. You check machine and labour limits.",
+      "prompts": [
+        "Here are today’s part shortages and open orders [paste]. Suggest two ways to re-sequence production and the risk of each.",
+        "Write a short shift briefing about the change in plan, in plain language."
+      ],
+      "keep": "Safety, machine limits and the final schedule."
+    },
+    "qual": {
+      "before": "Read supplier audit reports and complaints one by one.",
+      "after": "AI summarises complaints and audit findings and spots repeating causes. You decide the actions.",
+      "prompts": [
+        "Summarise these 30 complaints [paste] into the top five causes with example numbers.",
+        "List what I should check before approving a replacement part from a new supplier."
+      ],
+      "keep": "Release and rejection decisions, and sign-off on any replacement part."
+    },
+    "fin": {
+      "before": "Calculate the cost of a disruption in spreadsheets, days later.",
+      "after": "AI drafts cost scenarios and explains variances in plain language. Finance checks every number.",
+      "prompts": [
+        "Here are extra freight, overtime and penalty costs [paste]. Draft a one-page summary of the cost of this disruption.",
+        "Explain this variance in plain English for a manager: [paste]."
+      ],
+      "keep": "Numbers that go into reports, and every payment."
+    },
+    "cust": {
+      "before": "Look up customs rules and codes in long documents.",
+      "after": "AI summarises the rules and drafts explanatory text. You verify the codes and the law.",
+      "prompts": [
+        "Summarise what documents we usually need to ship [product] from Germany to [country]. I will confirm with official sources.",
+        "Draft a polite question to our broker about a delay at the border."
+      ],
+      "keep": "Tariff codes, declarations and legal decisions. Confirm with official sources."
+    },
+    "sales": {
+      "before": "Answer customers one by one and guess delivery dates.",
+      "after": "AI drafts honest updates from the real shipment status and suggests who to call first.",
+      "prompts": [
+        "Using this order status [paste], draft a short, honest update for the customer with a date range.",
+        "Rank these 15 customers by how much a delay would hurt them, and say why."
+      ],
+      "keep": "Promises, discounts and exceptions."
+    },
+    "sust": {
+      "before": "Collect supplier emissions data through long surveys.",
+      "after": "AI reads supplier reports, finds gaps and drafts follow-up requests.",
+      "prompts": [
+        "From these supplier reports [paste], list the missing data points for each supplier.",
+        "Draft a friendly reminder asking for [data] by [date]."
+      ],
+      "keep": "Reported figures and public claims. Verify before publishing."
+    },
+    "data": {
+      "before": "Clean data and write queries by hand for each question.",
+      "after": "AI drafts queries, explains dashboards and summarises results. You validate the data.",
+      "prompts": [
+        "Here is the table structure [paste]. Write a SQL query for late deliveries by supplier last month and explain each step.",
+        "Explain what could make this chart misleading: [describe]."
+      ],
+      "keep": "Data quality and definitions. Test every AI-written query."
+    },
+    "ops": {
+      "before": "Chase updates from many teams in meetings.",
+      "after": "AI turns reports and emails into one situation summary with open risks and owners.",
+      "prompts": [
+        "Combine these team updates [paste] into a one-page situation report with risks, owners and next steps.",
+        "List the five questions a board member would ask about this disruption."
+      ],
+      "keep": "Priorities, budget and every decision."
+    },
+    "fwd": {
+      "before": "Check carrier notices and customer emails across many shipments.",
+      "after": "AI sorts notices by affected customer, drafts alerts and rebooking requests.",
+      "prompts": [
+        "From these carrier notices [paste], list which customer shipments are affected and what each customer should hear.",
+        "Draft a rebooking request to the carrier for [route] with our deadline."
+      ],
+      "keep": "Bookings, rates and any statement about liability."
+    },
+    "buyer": {
+      "before": "Check delivery dates by phone and re-plan promotions by hand.",
+      "after": "AI compares delivery dates with promotion dates and drafts supplier messages.",
+      "prompts": [
+        "Here are the promotion dates and expected deliveries [paste]. Which promotions are at risk and by how many days?",
+        "Draft a message asking a supplier to prioritise [product] before [date]."
+      ],
+      "keep": "Orders, volumes and promotion decisions."
+    }
+  },
+  "options_and_playbooks": {
+    "rhine": {
+      "planner": {
+        "role": "Supply planner",
+        "question": "Stock at the plant lasts 4 days and the barge is stuck near Koblenz. The rail carrier will hold 40 slots for you at no cost until 16:00 today, then release them to other customers. What do you do first?",
+        "options": [
+          {
+            "text": "Ask the rail carrier to hold the 40 slots free of charge before 16:00, and decide later whether to use them.",
+            "verdict": "Strongest first move",
+            "point_of_view": "Time view",
+            "why": "A free hold costs nothing and keeps every choice open. The analysis takes an hour. The slots cannot be recovered once they are released."
+          },
+          {
+            "text": "Ask the AI which orders run out first, using the ERP stock report, and only then decide about rail.",
+            "verdict": "Sensible, with a catch",
+            "point_of_view": "Analysis view",
+            "why": "You will need that list, and the AI can make it fast. The catch is the clock: if the analysis runs past 16:00, the slots are gone. Do it right after the hold."
+          },
+          {
+            "text": "Call your three largest customers now, so they hear about a possible delay from you before they hear it elsewhere.",
+            "verdict": "Sensible, with a catch",
+            "point_of_view": "Customer view",
+            "why": "Early honesty protects trust, and this call is a good move. But without facts you can only say ‘maybe’. A call after you know what is at risk is far more useful."
+          },
+          {
+            "text": "Wait a day for the barge to move. Rail costs more, and the water level may rise again before the stock runs low.",
+            "verdict": "Tempting, but it backfires",
+            "point_of_view": "Cost view",
+            "why": "It looks careful with money. But four days of stock is your whole buffer, and nobody can promise the river recovers. Waiting spends the buffer, and the free hold removes the cost argument."
+          },
+          {
+            "text": "Study the force majeure clause first and settle with the supplier who pays for the extra transport, before you act.",
+            "verdict": "Tempting, but it backfires",
+            "point_of_view": "Contract view",
+            "why": "Who pays matters, and you should keep notes for a later claim. But cost can be argued after the plant is supplied. A stopped line costs far more than a late paragraph."
+          }
+        ],
+        "playbook": {
+          "do": [
+            "Buy time first: ask the carrier to hold rail slots at no cost, and write down the deadline.",
+            "Find the clock: give the LLM your ERP stock report and open orders, and ask which orders run out first and on which day.",
+            "Ask GenAI for three recovery options (rail, truck, split) as a table, then replace its cost guesses with real quotes.",
+            "Brief customers and management with facts, and decide the spend yourself."
+          ],
+          "llm": [
+            "Reads the carrier notice, the water-level bulletin and your stock report together.",
+            "Answers: which orders run out first, and on which day?",
+            "Pulls the hold deadline and its conditions out of the carrier email."
+          ],
+          "gen": [
+            "Drafts the three recovery options as a comparison table.",
+            "Drafts the quote request to carriers.",
+            "Drafts the customer notice with a date range, and a one-page summary for management."
+          ],
+          "keep": "Booking and spending, the numbers in the ERP, and every date promised to a customer.",
+          "learn": "When time is the constraint, secure a free option first, then analyse. AI speeds up the analysis. It cannot extend a deadline.",
+          "pr": [
+            "Here is the carrier email [paste] and our stock report [paste]. State the hold deadline and list which orders run out first, and on which day. Say what you are unsure about.",
+            "Draft a table comparing rail, truck and a split shipment from Koblenz to Mannheim: transit time, what must be checked, and what information is missing."
+          ]
+        }
+      },
+      "proc": {
+        "role": "Procurement manager",
+        "question": "Your customer contract charges a late-delivery penalty from day 5 and requires written notice of a force majeure event within 3 days. Carrier X offers rail with a firm date at a high price. Carrier Y is cheaper but only ‘best effort’. What first?",
+        "options": [
+          {
+            "text": "Take Carrier Y. The extra freight for X is larger than a week of penalty, so the cheaper option wins.",
+            "verdict": "Tempting, but it backfires",
+            "point_of_view": "Cost view",
+            "why": "You cannot compare a certain cost with an unknown delay. If Y slips by three weeks, the penalty and the lost customer cost more than the saving."
+          },
+          {
+            "text": "Book Carrier X’s firm date straight away. Certainty is worth the higher price while a penalty clock is running.",
+            "verdict": "Sensible, with a catch",
+            "point_of_view": "Risk view",
+            "why": "A sound instinct, and it may well be the right booking. The catch is that you commit large money before you know whether the penalty applies after a force majeure notice."
+          },
+          {
+            "text": "Send the written notice the contract requires, drafted with AI help and approved by legal.",
+            "verdict": "Strongest first move",
+            "point_of_view": "Contract view",
+            "why": "A missed notice deadline can cancel a right you would otherwise have. The notice costs almost nothing and does not stop you from booking transport right afterwards."
+          },
+          {
+            "text": "Ask the AI to compare both quotes against the penalty and tell you which one to take.",
+            "verdict": "Sensible, with a catch",
+            "point_of_view": "AI view",
+            "why": "Good for the arithmetic. But ‘best effort’ has no date, so any number the AI gives for Carrier Y is a guess. Use it to model both cases, not to decide."
+          },
+          {
+            "text": "Phone the customer’s buyer and ask them to waive the penalty informally, with nothing in writing.",
+            "verdict": "Tempting, but it backfires",
+            "point_of_view": "Relationship view",
+            "why": "A friendly call helps the relationship, but it protects nothing. Verbal waivers are hard to prove, and you may still lose your rights if the written notice never goes."
+          }
+        ],
+        "playbook": {
+          "do": [
+            "Check the deadline: find the notice period and the penalty start in your customer contract.",
+            "Send the written notice, with legal’s approval, before the deadline.",
+            "Ask both carriers in writing what ‘firm’ and ‘best effort’ mean: dates, conditions, and who pays if it slips.",
+            "Model two cases, penalty applies or not, with real quotes. Then book as the approver."
+          ],
+          "llm": [
+            "Pulls the force majeure definition, notice period and penalty start into one table from the contracts.",
+            "Compares what each carrier promises, and lists the missing conditions."
+          ],
+          "gen": [
+            "Drafts the force majeure notice for legal to review.",
+            "Drafts a clarification email to both carriers.",
+            "Drafts a one-page decision memo with the two cases."
+          ],
+          "keep": "What a clause legally means, signing, and any booking. Legal reviews the notice.",
+          "learn": "In a contract, a deadline can matter more than a price. Ask the LLM to find the clocks first, and ask legal what they mean.",
+          "pr": [
+            "From this customer contract [paste], list in a table: the force majeure definition, the notice period, the penalty start and the penalty amount. Quote the clause number for each.",
+            "Draft a short written force majeure notice for [customer] about low water on the Rhine. Leave blanks for facts I must fill in. Do not invent any dates."
+          ]
+        }
+      },
+      "log": {
+        "role": "Logistics coordinator",
+        "question": "Your supplier sold DAP Mannheim, so the cargo is the supplier’s risk until it reaches your plant. The carrier now proposes to unload at Koblenz and continue by rail. What first?",
+        "options": [
+          {
+            "text": "Tell the carrier to go ahead with rail right away. The plant needs parts, and speed matters most to keep the line running.",
+            "verdict": "Tempting, but it backfires",
+            "point_of_view": "Operations view",
+            "why": "Under DAP the supplier arranges the carriage and bears the risk. If you change the route yourself, you blur who is responsible, and the supplier’s insurance may not cover a route it did not approve."
+          },
+          {
+            "text": "Ask the AI to explain what DAP means for transshipment, using your contract, before you contact anyone.",
+            "verdict": "Sensible, with a catch",
+            "point_of_view": "AI view",
+            "why": "Useful and fast. But the AI explains the rule, it cannot give the supplier’s approval. Read its answer against the contract wording, then send the email."
+          },
+          {
+            "text": "Warn the plant and sales that parts will be late, and ask production to re-sequence the next few days.",
+            "verdict": "Sensible, with a catch",
+            "point_of_view": "Plant view",
+            "why": "Good internal communication, and the plant will need it. But it does not move the cargo, so do it in parallel with the supplier email and not instead of it."
+          },
+          {
+            "text": "Ask the supplier in writing to approve the new route, who pays, and that its cargo insurance covers it.",
+            "verdict": "Strongest first move",
+            "point_of_view": "Contract view",
+            "why": "Under DAP the party that carries the risk must agree how the goods move. A written yes now prevents an insurance gap and a dispute later, and it takes one email."
+          },
+          {
+            "text": "Get quotes for transshipment from three handlers at Koblenz and pick the cheapest.",
+            "verdict": "Tempting, but it backfires",
+            "point_of_view": "Cost view",
+            "why": "Cost matters, but you may be shopping for a service the supplier has to arrange and pay for. You could end up with a bill and no right to claim it back."
+          }
+        ],
+        "playbook": {
+          "do": [
+            "Read the contract: which Incoterm applies, who arranges the carriage, who bears the risk.",
+            "Email the supplier for written approval of the new route, who pays, and the insurance cover.",
+            "Ask the carrier for the transshipment plan at Koblenz: handler, date, and who is responsible at each step.",
+            "Keep a timestamped log of every call and decision."
+          ],
+          "llm": [
+            "Finds the Incoterm and transport clauses in the contract and quotes them.",
+            "Reads the carrier notice and extracts the proposed steps and dates.",
+            "Reads the insurance certificate and lists what it covers."
+          ],
+          "gen": [
+            "Drafts the approval request to the supplier.",
+            "Drafts the transshipment request to the carrier.",
+            "Drafts the update for the plant and an incident log template."
+          ],
+          "keep": "Approvals, bookings, and any statement about insurance cover, which your broker confirms.",
+          "learn": "The Incoterm tells you who bears the risk. Send your first message to that party, in writing.",
+          "pr": [
+            "From this contract [paste], tell me which Incoterm applies and quote the clauses on who arranges and pays for carriage and who bears risk. Say if anything is unclear.",
+            "Draft a short email to our supplier asking them to approve moving the cargo from barge to rail at Koblenz, to confirm who pays, and to confirm that their insurance covers it. Leave blanks for facts I must add."
+          ]
+        }
+      }
+    },
+    "port": {
+      "log": {
+        "role": "Logistics coordinator",
+        "question": "40 containers wait for Hamburg. The carrier offers to discharge 12 of them at Rotterdam, with trucking to Hanover at extra cost. It picks them by position on the ship, not by cargo, and wants your answer by noon tomorrow. Your three emptiest stores run out in 8 days. What first?",
+        "options": [
+          {
+            "text": "Before noon, have the AI match the 12 packing lists against the three stores’ needs, then check with the carrier.",
+            "verdict": "Strongest first move",
+            "point_of_view": "Data view",
+            "why": "The deadline is real, and the decision depends on what is inside. The AI matches long lists quickly, and the carrier check catches its mistakes."
+          },
+          {
+            "text": "Decline Rotterdam. The strike is short, and the extra trucking would hurt the margin on the whole shipment.",
+            "verdict": "Tempting, but it backfires",
+            "point_of_view": "Cost view",
+            "why": "Strikes end, but the backlog takes days to clear afterwards, and another warning strike is already announced. Eight days of stock leaves little room to wait."
+          },
+          {
+            "text": "Ask the carrier to choose a different set of 12 containers, so the ones you need are discharged at Rotterdam.",
+            "verdict": "Sensible, with a catch",
+            "point_of_view": "Carrier view",
+            "why": "A smart request and worth asking. But the carrier said position decides, so it may be impossible, and you need to know which containers you want before you ask."
+          },
+          {
+            "text": "Accept Rotterdam for all 12 now to secure the slots, and sort out what is inside the containers later on.",
+            "verdict": "Tempting, but it backfires",
+            "point_of_view": "Operations view",
+            "why": "Fast, but you could pay extra freight to bring in goods the stores do not need first. The slots are only worth it if the right cargo is inside."
+          },
+          {
+            "text": "Tell the three stores now to plan with reduced ranges and to put up ‘back soon’ notices on empty shelves.",
+            "verdict": "Sensible, with a catch",
+            "point_of_view": "Store view",
+            "why": "Honest, and kind to store teams. But it gives up before a solution is tested, and it uses your eight days without trying to extend them."
+          }
+        ],
+        "playbook": {
+          "do": [
+            "Get the container list: bills of lading and packing lists for the 12 offered containers.",
+            "Match them with the three stores’ needs using the AI, and check the top matches with the carrier.",
+            "Decide before noon: accept, accept in part, or ask for a different set.",
+            "Tell the stores and the warehouse what to expect, as ranges."
+          ],
+          "llm": [
+            "Reads packing lists and bills of lading and matches contents to store needs.",
+            "Lists which containers are most urgent and why."
+          ],
+          "gen": [
+            "Drafts the reply to the carrier before noon.",
+            "Drafts the update to store managers.",
+            "Drafts a short summary for the logistics lead."
+          ],
+          "keep": "The decision to spend on Rotterdam, and any change of route.",
+          "learn": "When a deadline forces a decision, find out what you are really buying. The AI is fast at matching, and a person checks the match.",
+          "pr": [
+            "Here are the packing lists for 12 containers [paste] and what three stores need [paste]. Match them and list which containers hold what each store needs. Mark anything uncertain.",
+            "Draft a short reply to the carrier about the Rotterdam offer. Leave the decision blank for me to fill in."
+          ]
+        }
+      },
+      "wh": {
+        "role": "Warehouse manager",
+        "question": "A few trucks arrive for days, then many at once. The works council agreement limits overtime to 2 hours a day and requires 48 hours’ notice to change a shift. The first wave is expected in 3 days, but the date could move a day either way. What first?",
+        "options": [
+          {
+            "text": "Keep the normal shifts and pay overtime when the trucks arrive. Paying people to wait would be wasted money.",
+            "verdict": "Tempting, but it backfires",
+            "point_of_view": "Cost view",
+            "why": "The overtime cap and the notice rule mean you may not be allowed to do this. Breaking the agreement can cost more than a standby shift."
+          },
+          {
+            "text": "Ask hauliers to book arrival slots, so the trucks come evenly spread, even if some have to wait.",
+            "verdict": "Sensible, with a catch",
+            "point_of_view": "Haulier view",
+            "why": "Slot booking helps and is the right long-term fix. But with dates moving, you cannot enforce slots yet, and drivers who wait outside may refuse your next booking."
+          },
+          {
+            "text": "Give the 48-hour notice now for a standby shift on each possible day, so the rules are met either way.",
+            "verdict": "Strongest first move",
+            "point_of_view": "People view",
+            "why": "The notice rule is a hard limit, and it is the one you can still meet. A standby shift can be cancelled. A missed notice cannot be recovered when the trucks are at the gate."
+          },
+          {
+            "text": "Close the yard to trucks without a booked slot, to prevent long queues and accidents at the gates.",
+            "verdict": "Tempting, but it backfires",
+            "point_of_view": "Safety view",
+            "why": "Safety on the yard matters. But refusing trucks that carry the stock the stores need turns a congestion problem into a shortage."
+          },
+          {
+            "text": "Ask the AI to turn the arrival list into an hourly dock plan, and publish it to the team and the hauliers.",
+            "verdict": "Sensible, with a catch",
+            "point_of_view": "AI view",
+            "why": "The plan is a good draft. The catch is publishing it as final when the date may move. It also does not know the notice rule or the overtime cap."
+          }
+        ],
+        "playbook": {
+          "do": [
+            "Check the shift rules: notice period and overtime cap.",
+            "Give notice for a standby shift on each possible arrival day.",
+            "Ask the LLM for three dock plans: trucks early, on time, and a day late.",
+            "Publish slots to hauliers as ranges, and firm them up when the ships clear."
+          ],
+          "llm": [
+            "Turns arrival lists into three dock plans with the busiest hours marked.",
+            "Reads the works council agreement and lists the limits that apply to each plan."
+          ],
+          "gen": [
+            "Drafts the standby-shift notice for your team lead to approve.",
+            "Drafts slot messages for hauliers in English and German.",
+            "Drafts a short briefing for the shift team."
+          ],
+          "keep": "Safety, labour rules and the final shift plan.",
+          "learn": "Plan for the date range, not a single date. The rules about people bind you as much as the dock count.",
+          "pr": [
+            "Here is the arrival list [paste] and our shift rules [paste]. Make three hourly dock plans: trucks early, on time, and a day late. Mark the peaks and any rule we would break.",
+            "Write a short message for hauliers offering arrival slots in two-hour windows, in English and German. Say that dates may move."
+          ]
+        }
+      },
+      "svc": {
+        "role": "Customer service",
+        "question": "Customers ask where their orders are. The tracking system shows ‘in transit’ even for containers that are actually waiting at the port. Your manager wants fewer complaints this week, and sales would rather not mention delays during a promotion. What first?",
+        "options": [
+          {
+            "text": "Let the AI draft all the replies from the tracking status, and send them after a quick read.",
+            "verdict": "Tempting, but it backfires",
+            "point_of_view": "AI view",
+            "why": "The AI will repeat the mistake in the data with great confidence, and a quick read will not catch it. Good drafting does not fix a wrong status."
+          },
+          {
+            "text": "Offer a goodwill discount to anyone who complains, to keep them calm while their stock is late.",
+            "verdict": "Tempting, but it backfires",
+            "point_of_view": "Goodwill view",
+            "why": "Customers may value it, but you probably lack the authority, and you do not yet know who is really affected. Discounts follow facts, and sales or finance approve them."
+          },
+          {
+            "text": "Ask logistics for the list of really delayed orders, since tracking says ‘in transit’ even at the port.",
+            "verdict": "Strongest first move",
+            "point_of_view": "Data view",
+            "why": "Your replies are only as good as the status behind them. A short call to logistics gives you the true list, and you can write honest replies from it."
+          },
+          {
+            "text": "Reply that orders are on their way and that you will update them soon, to protect the promotion.",
+            "verdict": "Tempting, but it backfires",
+            "point_of_view": "Sales view",
+            "why": "It sounds harmless, but you know the delay is real. Customers who find out later complain more and trust you less."
+          },
+          {
+            "text": "Ask the AI to sort the incoming emails by order and question, and prepare the five most common answers.",
+            "verdict": "Sensible, with a catch",
+            "point_of_view": "Efficiency view",
+            "why": "A good first step that saves time. It does not yet give you true dates, so the answers still need a checked status."
+          }
+        ],
+        "playbook": {
+          "do": [
+            "Ask logistics for the verified list of delayed orders and the expected range for each.",
+            "Ask the LLM to group the incoming emails by order and question.",
+            "Ask GenAI to draft honest replies with a date range and the time of your next update.",
+            "Escalate promises, exceptions and discounts to sales."
+          ],
+          "llm": [
+            "Groups customer emails by order number and type of question.",
+            "Matches each email to the verified delay list and flags orders that are missing from it."
+          ],
+          "gen": [
+            "Drafts replies with a date range and the next update time.",
+            "Drafts a short internal note on the most common questions for your team.",
+            "Drafts a status line for the website or auto-reply, which a person approves."
+          ],
+          "keep": "Every date given to a customer, and any discount or exception.",
+          "learn": "AI repeats the data it is given. Check the status before you ask it to write.",
+          "pr": [
+            "Here are 20 customer emails [paste] and the verified delay list [paste]. Group the emails by order, and mark any order that is not on the list.",
+            "Using this verified status [paste], write a short honest reply with a date range and the time of our next update. Make no promise we cannot keep."
+          ]
+        }
+      }
+    },
+    "chips": {
+      "proc": {
+        "role": "Procurement manager",
+        "question": "Your only chip source stopped shipping, and you have 10 days of stock. A broker offers chips today at a high price, with a certificate but no trace back to the maker. Engineering says a pin-compatible chip from another maker ‘probably works’ but needs six weeks of testing. What first?",
+        "options": [
+          {
+            "text": "Ask the AI to find chip suppliers worldwide, and email the first ten it lists.",
+            "verdict": "Tempting, but it backfires",
+            "point_of_view": "AI view",
+            "why": "An AI can list names that do not exist or that are unvetted. Mass emails to unknown firms invite scams, and a wrong order costs money and time."
+          },
+          {
+            "text": "Start validating the pin-compatible chip now, and plan for six weeks of testing work before it can be approved.",
+            "verdict": "Sensible, with a catch",
+            "point_of_view": "Engineering view",
+            "why": "A necessary move for the longer term. But it does not feed the line during those six weeks, so it cannot be your first and only step."
+          },
+          {
+            "text": "Call the chipmaker and your distributor, and ask for allocation or stock outside the affected flow.",
+            "verdict": "Strongest first move",
+            "point_of_view": "Supplier view",
+            "why": "The people who sold you the chip are the likeliest source of approved parts, and they decide who gets scarce stock. The earlier you ask, the better your place in the queue."
+          },
+          {
+            "text": "Buy from the broker today. The certificate looks fine, the stock is real, and the line keeps running without a gap.",
+            "verdict": "Tempting, but it backfires",
+            "point_of_view": "Speed view",
+            "why": "A certificate without traceability is exactly what counterfeit chips come with. In a car part that is a safety and legal risk, and a recall costs far more than a gap in supply."
+          },
+          {
+            "text": "Warn your customers now that deliveries are at risk, and give them the 10-day figure.",
+            "verdict": "Sensible, with a catch",
+            "point_of_view": "Customer view",
+            "why": "Early warning is valued in this industry. But without a list of the products really affected, it gives them nothing to act on, and it may cause panic."
+          }
+        ],
+        "playbook": {
+          "do": [
+            "Call the chipmaker and your distributor for allocation, stock and written lead times.",
+            "Ask the LLM to scan your bills of materials: which products and customers use this chip?",
+            "Start engineering validation of an alternative in parallel.",
+            "Warn the affected customers with a list, not a rumour."
+          ],
+          "llm": [
+            "Scans bills of materials and lists every product that uses the chip.",
+            "Summarises supplier emails and export notices.",
+            "Finds similar parts in your part database, for engineering to review."
+          ],
+          "gen": [
+            "Drafts the allocation request to the chipmaker and distributor.",
+            "Drafts the warning to affected customers.",
+            "Drafts the management summary."
+          ],
+          "keep": "Approval of any replacement part, which stays with engineering, and every purchase.",
+          "learn": "Start where scarce supply is allocated: with people who know the supplier. Use AI to find exposure and to draft, not to find strangers to buy from.",
+          "pr": [
+            "Here are the bills of materials [paste]. List every product that uses chip [part number], with the customer and the quantity. Show which numbers you are unsure of.",
+            "Draft an email to our distributor asking for allocation of chip [part number] for the next 8 weeks. Leave quantities blank for me to fill in."
+          ]
+        }
+      },
+      "planner": {
+        "role": "Supply planner",
+        "question": "Stock covers 10 days. The chip is in 12 products. Sales wants the biggest customer served, finance wants the highest-margin product built, and the plant wants to build what is easiest. Nobody agrees. What first?",
+        "options": [
+          {
+            "text": "Build the highest-margin product first, because profit pays for everything else.",
+            "verdict": "Sensible, with a catch",
+            "point_of_view": "Finance view",
+            "why": "A fair tie-breaker. As the only rule it ignores penalties and the customers you need next year."
+          },
+          {
+            "text": "Ask the AI to decide the allocation and apply it, because it weighs margin, penalties and dates faster than people.",
+            "verdict": "Tempting, but it backfires",
+            "point_of_view": "AI view",
+            "why": "The AI can weigh what you give it. It cannot know your strategy or who must be kept at all costs, and nobody would be accountable for the choice."
+          },
+          {
+            "text": "Get sales, finance and the plant together for 30 minutes, agree a written allocation rule, and build to it.",
+            "verdict": "Strongest first move",
+            "point_of_view": "Team view",
+            "why": "Allocation is a business decision with trade-offs, and a rule agreed in advance saves the argument each time stock arrives. A person must own the rule and record why."
+          },
+          {
+            "text": "Split the chips evenly across all 12 products, so every customer gets something.",
+            "verdict": "Tempting, but it backfires",
+            "point_of_view": "Fairness view",
+            "why": "It feels fair, but you end up with unfinished products for everyone and complete ones for nobody. Partial kits cannot ship."
+          },
+          {
+            "text": "Protect the customers with penalty clauses first, because those costs are certain and can be calculated.",
+            "verdict": "Sensible, with a catch",
+            "point_of_view": "Contract view",
+            "why": "A sound principle. But penalties may not apply under force majeure, and it can starve a strategic customer who has no penalty clause."
+          }
+        ],
+        "playbook": {
+          "do": [
+            "Ask the LLM to build one table: chips in stock against open orders, by product, customer, penalty and margin.",
+            "Get sales, finance and the plant in a 30-minute meeting and agree one written rule.",
+            "Build to the rule, and recheck the table after each chip delivery.",
+            "Record why, for later audits and for the next shortage."
+          ],
+          "llm": [
+            "Combines ERP exports into one table of chips against open orders.",
+            "Flags which orders have penalty clauses, from the contract terms you paste."
+          ],
+          "gen": [
+            "Drafts the one-page allocation proposal for the meeting.",
+            "Drafts the production plan for the next 10 days.",
+            "Drafts the note to customers who will be served late."
+          ],
+          "keep": "The allocation rule and every exception. People agree it and own it.",
+          "learn": "In a shortage the decision is about priorities, and people set them. AI prepares the table and the paperwork.",
+          "pr": [
+            "Here are chip stock and open orders from the ERP [paste]. Build a table by product with customer, due date, penalty and margin, and flag where data is missing.",
+            "Draft a one-page allocation proposal with two options and what each costs. I will decide with sales and finance."
+          ]
+        }
+      },
+      "wh": {
+        "role": "Warehouse manager",
+        "question": "The system shows 8,000 chips, but a quick look on the shelves suggests about 7,200. The planner wants the chips reserved for orders today. What first?",
+        "options": [
+          {
+            "text": "Tell the planner the real number is probably 7,200 and that you will confirm after the count.",
+            "verdict": "Sensible, with a catch",
+            "point_of_view": "Planner view",
+            "why": "Honest and useful, and the planner can plan with a range. It does not replace the count, and ‘probably’ should never become a number in the system."
+          },
+          {
+            "text": "Report the 800 as lost to finance immediately, so the books are right before the month end closes.",
+            "verdict": "Tempting, but it backfires",
+            "point_of_view": "Finance view",
+            "why": "You do not yet know whether they are lost, misposted, in another location or scrapped. Writing them off early hides the cause."
+          },
+          {
+            "text": "Count the chip location now, correct the system with a documented adjustment, then release the stock.",
+            "verdict": "Strongest first move",
+            "point_of_view": "Control view",
+            "why": "Everything downstream depends on this number. A real count takes hours, and it protects every order that follows."
+          },
+          {
+            "text": "Reserve 8,000 as the system shows, so planning can start today, and fix the small difference later on.",
+            "verdict": "Tempting, but it backfires",
+            "point_of_view": "Speed view",
+            "why": "You would promise 800 chips that may not exist, and the planner would start orders you cannot complete."
+          },
+          {
+            "text": "Ask the AI to compare receipts, issues and scrap postings to find where the 800 went.",
+            "verdict": "Sensible, with a catch",
+            "point_of_view": "AI view",
+            "why": "Helpful for finding the cause. But it explains what the records say, not what is on the shelf. Count first, investigate second."
+          }
+        ],
+        "playbook": {
+          "do": [
+            "Count the location now, and note who counted and when.",
+            "Correct the system with a documented adjustment.",
+            "Ask the LLM to compare receipts, issues and scrap postings to explain the difference.",
+            "Release the reservation to the planner with the true number."
+          ],
+          "llm": [
+            "Compares goods receipts, issues and scrap postings to suggest where the difference arose.",
+            "Reads the cycle count sheet and highlights odd entries."
+          ],
+          "gen": [
+            "Drafts the short stock report for planners.",
+            "Drafts the adjustment note for finance.",
+            "Drafts a checklist for the next count."
+          ],
+          "keep": "The count, the adjustment and the sign-off.",
+          "learn": "The shelf is the truth. AI explains the records. It cannot see the shelf.",
+          "pr": [
+            "Here are the receipts, issues and scrap postings for chip [part number] [paste]. Suggest three possible reasons for a gap of 800 pieces, and what to check for each.",
+            "Write a short note for finance explaining a stock adjustment of 800 pieces, with blanks for the facts I must confirm."
+          ]
+        }
+      }
+    },
+    "cyber": {
+      "planner": {
+        "role": "Supply planner",
+        "question": "Orders from your biggest customer have stopped. Then an email arrives from what looks like their purchasing team: ‘Systems are back. Please resend all open orders through this new link.’ What first?",
+        "options": [
+          {
+            "text": "Ask the AI whether the email looks genuine, and proceed if it says it does.",
+            "verdict": "Sensible, with a catch",
+            "point_of_view": "AI view",
+            "why": "An AI can point out warning signs, which is useful as a second opinion. But a polished email proves nothing, because attackers also use AI to write convincing text."
+          },
+          {
+            "text": "Click the link and resend the orders now. The sooner they restart, the sooner you can ship again.",
+            "verdict": "Tempting, but it backfires",
+            "point_of_view": "Speed view",
+            "why": "This is the classic trap. Attackers send messages that look like a customer’s at exactly this moment, and the link may steal logins or spread malware."
+          },
+          {
+            "text": "Do not click. Report the email to IT security, then phone your known contact on a trusted number.",
+            "verdict": "Strongest first move",
+            "point_of_view": "Security view",
+            "why": "A call to a trusted number is the check an attacker cannot fake. IT security needs to know in case other suppliers get the same message."
+          },
+          {
+            "text": "Plan production at a reduced rate from the last known call-offs, and keep the warehouse informed while you verify.",
+            "verdict": "Sensible, with a catch",
+            "point_of_view": "Planning view",
+            "why": "A sensible way to keep running. It is a planning step, though, and it does not deal with the email in front of you."
+          },
+          {
+            "text": "Reply to the email and ask whether the link is genuine.",
+            "verdict": "Tempting, but it backfires",
+            "point_of_view": "Reply view",
+            "why": "If the email is fake, you are talking to the attacker, who will say yes. Verify through a different channel."
+          }
+        ],
+        "playbook": {
+          "do": [
+            "Do not click, reply or resend anything.",
+            "Report the email to IT security and keep it as evidence.",
+            "Phone your known contact, on a number from your own records.",
+            "Plan at a reduced rate from the last confirmed call-offs, and keep the warehouse informed."
+          ],
+          "llm": [
+            "Summarises what you know from many channels, with the time and source of each fact.",
+            "Highlights warning signs in the email, as a second opinion only."
+          ],
+          "gen": [
+            "Drafts the holding message to your real contact.",
+            "Drafts an internal update on production and stock.",
+            "Drafts the plan for flexible shifts if the stop lasts."
+          ],
+          "keep": "Verifying who is asking, and any decision to restart. Never give AI access to compromised systems.",
+          "learn": "Fake messages look perfect now, so verify through a second channel. AI can draft and summarise. It cannot prove who sent something.",
+          "pr": [
+            "Here is a suspicious email [paste]. List the warning signs, and say clearly that you cannot confirm who sent it. I will verify by phone.",
+            "Draft a short holding message for our real contact at [customer], saying that we are ready to resume and that we will call to agree how. Leave blanks for details."
+          ]
+        }
+      },
+      "log": {
+        "role": "Logistics coordinator",
+        "question": "Loaded trucks wait because the customer’s gate system is offline. The customer’s plant manager phones: ‘Send the trucks anyway. We will unload by hand and sort the paperwork later.’ What first?",
+        "options": [
+          {
+            "text": "Hold all trucks until the customer’s systems are fully restored and the gate can scan delivery notes again.",
+            "verdict": "Tempting, but it backfires",
+            "point_of_view": "Safety view",
+            "why": "Safe on paper, but the real shutdown in this case lasted close to a month. Waiting means idle trucks and no deliveries for weeks."
+          },
+          {
+            "text": "Send the trucks as asked. The customer needs the parts, and the plant manager has given the instruction by phone.",
+            "verdict": "Sensible, with a catch",
+            "point_of_view": "Customer view",
+            "why": "This is often what happens, and it can be right. The catch is that a phone call leaves no proof of who took delivery, so confirm it in writing the same day."
+          },
+          {
+            "text": "Unload some trucks at your own depot and reload them later, to avoid waiting fees at the customer’s gate.",
+            "verdict": "Tempting, but it backfires",
+            "point_of_view": "Cost view",
+            "why": "It adds handling, damage risk and delay, and the goods are still not at the customer. It moves the problem to your site."
+          },
+          {
+            "text": "Agree by email, to a verified address, what is delivered when, who signs and who bears the risk, then send.",
+            "verdict": "Strongest first move",
+            "point_of_view": "Contract view",
+            "why": "A short written agreement turns the phone call into something you can rely on. It covers delivery proof, risk and invoicing, and it takes a few minutes."
+          },
+          {
+            "text": "Ask the AI to draft a manual delivery protocol, with what to log and who signs, and agree it with the customer.",
+            "verdict": "Sensible, with a catch",
+            "point_of_view": "AI view",
+            "why": "A good use of AI: it drafts a checklist in minutes. It comes after the agreement in principle, and the customer must accept it."
+          }
+        ],
+        "playbook": {
+          "do": [
+            "Agree in writing, to a verified address, what is delivered when, who signs, and who bears the risk.",
+            "Ask the LLM to draft a manual delivery protocol and a log template.",
+            "Send trucks in small, agreed batches and log each handover with name and time.",
+            "Check the Incoterm and the contract for who bears risk and cost while trucks wait."
+          ],
+          "llm": [
+            "Reads the delivery terms and tells you, with the clause, who bears risk while trucks wait.",
+            "Summarises the log into an end-of-day status."
+          ],
+          "gen": [
+            "Drafts the manual delivery protocol and the log.",
+            "Drafts the written confirmation to the customer.",
+            "Drafts the update to your own management."
+          ],
+          "keep": "The agreement itself, handovers, and anything that moves goods or money. Never give AI access to the customer’s systems.",
+          "learn": "A phone call starts a solution. A short written agreement makes it safe.",
+          "pr": [
+            "From these delivery terms [paste], tell me who bears risk and cost when trucks wait at the customer’s gate because of an IT outage. Quote the clause.",
+            "Draft a short email confirming a manual delivery process: who signs, what we log, and that deliveries continue under the existing contract. Leave blanks for names and times."
+          ]
+        }
+      },
+      "proc": {
+        "role": "Procurement manager",
+        "question": "Your own suppliers ask whether you still need the parts on order. Most can restart quickly, but your special steel supplier has a 12-week lead time and would put you at the back of the queue if you cancel. What first?",
+        "options": [
+          {
+            "text": "Check the postponement and cancellation terms in every contract first, and change nothing until you know the penalties.",
+            "verdict": "Sensible, with a catch",
+            "point_of_view": "Contract view",
+            "why": "Careful, and some contracts will matter a lot. With many contracts it is slow, and a sorted list tells you which ones need the closest look."
+          },
+          {
+            "text": "Cancel all open purchase orders, to protect cash while income is frozen.",
+            "verdict": "Tempting, but it backfires",
+            "point_of_view": "Cash view",
+            "why": "It saves cash today, but restarting the long lead-time parts would take months, and suppliers may not give you back your place in the queue."
+          },
+          {
+            "text": "Sort open orders by lead time: pause those you can restart quickly, and protect the ones you cannot get back.",
+            "verdict": "Strongest first move",
+            "point_of_view": "Segment view",
+            "why": "The rule is to pause what you can restart and protect what you cannot. It uses lead time as the key fact, and it keeps your best suppliers."
+          },
+          {
+            "text": "Ask the AI to read the open orders and recommend what to cancel, then cancel what it lists.",
+            "verdict": "Tempting, but it backfires",
+            "point_of_view": "AI view",
+            "why": "The AI can sort and summarise. It does not know how long a restart takes unless you tell it, and acting on its list without a person’s check is how wrong orders get cancelled."
+          },
+          {
+            "text": "Phone your top five suppliers personally to explain, and ask them to hold deliveries for now.",
+            "verdict": "Sensible, with a catch",
+            "point_of_view": "Relationship view",
+            "why": "The personal touch counts, and these calls are needed. But without the sorted list you do not know what to ask each one."
+          }
+        ],
+        "playbook": {
+          "do": [
+            "Export open purchase orders with lead time, supplier and value.",
+            "Ask the LLM to sort them: restart in days, in weeks, in months.",
+            "Agree with the planner what to delay, slow or keep.",
+            "Call key suppliers first, and send a message to the rest."
+          ],
+          "llm": [
+            "Summarises open purchase orders by supplier, lead time and value.",
+            "Pulls postponement and cancellation clauses out of the contracts that matter most."
+          ],
+          "gen": [
+            "Drafts a message asking suppliers to hold shipments.",
+            "Drafts a script for the calls with the five key suppliers.",
+            "Drafts a short summary for finance."
+          ],
+          "keep": "What to delay or cancel, and every message that changes an order.",
+          "learn": "Not all orders are equal: lead time decides what you can safely pause. AI sorts and drafts, people decide.",
+          "pr": [
+            "Here are our open purchase orders [paste] with lead times. Sort them into restart in days, in weeks and in months, and list the ones where cancelling would put us at the back of a queue.",
+            "Draft a polite message asking [supplier] to hold shipments for two weeks, and say we will confirm by [date]. Do not mention the customer’s name."
+          ]
+        }
+      }
+    },
+    "redsea": {
+      "proc": {
+        "role": "Procurement manager",
+        "question": "You buy from Asia FOB Shanghai, so you arrange the sea freight. Carriers now sail around the Cape, and arrival is about 10 days later than planned. Spring starts in 6 weeks. What first?",
+        "options": [
+          {
+            "text": "Switch the best-selling parts to air freight now, to protect the season and the shelves in the shops.",
+            "verdict": "Sensible, with a catch",
+            "point_of_view": "Air view",
+            "why": "Right for a small number of light, urgent items where each day of delay costs real sales. For bulky parts the cost is too high, and it should follow the options."
+          },
+          {
+            "text": "Hold the next orders until freight rates fall back to normal, to save money on every container shipped.",
+            "verdict": "Tempting, but it backfires",
+            "point_of_view": "Finance view",
+            "why": "Rates may not fall soon, and the season will not wait. Empty shelves can cost far more than the extra freight."
+          },
+          {
+            "text": "Ask the supplier to rebook the containers on a faster service, since it knows the factory and the port best.",
+            "verdict": "Tempting, but it backfires",
+            "point_of_view": "Supplier view",
+            "why": "Under FOB you hold the freight contract once the goods are on board. The supplier cannot rebook it, and may not even know the options."
+          },
+          {
+            "text": "Ask the AI to rank the open orders by risk of missing the season, using the new carrier arrival dates.",
+            "verdict": "Sensible, with a catch",
+            "point_of_view": "AI view",
+            "why": "You will need this to choose between options. It can run in parallel with the forwarder request, but it does not create any options itself."
+          },
+          {
+            "text": "Ask your forwarder for options by service, carrier and part shipment, comparing reliability, not only price.",
+            "verdict": "Strongest first move",
+            "point_of_view": "Forwarder view",
+            "why": "You own the freight decision, and forwarders need time to answer. Starting that request first means you have real options when you decide."
+          }
+        ],
+        "playbook": {
+          "do": [
+            "Ask your forwarder for options: services, sailings, carriers and part shipments.",
+            "Ask the LLM to rank open orders by lateness risk against the dates you need them.",
+            "Choose where speed is worth money: the few lines where each day costs sales.",
+            "Update suppliers and sales with the new plan."
+          ],
+          "llm": [
+            "Reads carrier notices and flags which of your shipments are rerouted.",
+            "Compares new arrival dates with the dates you need stock.",
+            "Summarises rate changes across carriers."
+          ],
+          "gen": [
+            "Drafts the options request to the forwarder.",
+            "Drafts a message asking suppliers to produce the next order earlier.",
+            "Drafts the decision summary for your manager."
+          ],
+          "keep": "Freight bookings, spend and supplier agreements.",
+          "learn": "Know who controls the route. Under FOB it is you. Start the request that has a waiting time first.",
+          "pr": [
+            "From these carrier notices [paste], list which of our shipments are rerouted and the new expected arrival dates.",
+            "Here are the open orders with required dates [paste] and the new arrival dates [paste]. Rank them by days of lateness and importance of the product. Mark where my data is missing."
+          ]
+        }
+      },
+      "planner": {
+        "role": "Supply planner",
+        "question": "Orders now arrive about 10 days later than before, and arrival dates vary more from shipment to shipment. Your planning system still uses the old lead time. What first?",
+        "options": [
+          {
+            "text": "Double safety stock for every product, to be safe until the carriers return to a stable schedule.",
+            "verdict": "Tempting, but it backfires",
+            "point_of_view": "Safety view",
+            "why": "It ties up cash and warehouse space, and most products do not need it. It is the blunt version of the analysis you should do."
+          },
+          {
+            "text": "Tell retailers that deliveries are 10 days later across the board, and that they should plan their season on that.",
+            "verdict": "Sensible, with a catch",
+            "point_of_view": "Customer view",
+            "why": "Honest and simple. But one number hides the spread, so some shipments will still be later than you said."
+          },
+          {
+            "text": "Update the average lead time and its spread from actual arrival dates, then re-run safety stock in the tool.",
+            "verdict": "Strongest first move",
+            "point_of_view": "Data view",
+            "why": "Safety stock depends on the spread as well as the average. Real arrival dates show both, and the planning tool does the maths."
+          },
+          {
+            "text": "Keep the old lead time in the system, because the detour may end soon and extra stock only costs cash.",
+            "verdict": "Tempting, but it backfires",
+            "point_of_view": "Sales view",
+            "why": "Your plan would show stock arriving on time when it does not, and the gap would turn into stockouts."
+          },
+          {
+            "text": "Add 10 days to the average lead time in the system and leave the rest of the settings as they are.",
+            "verdict": "Sensible, with a catch",
+            "point_of_view": "Simple view",
+            "why": "Better than nothing and quick. But it ignores the wider spread in arrival dates, so safety stock stays too thin for the late shipments."
+          }
+        ],
+        "playbook": {
+          "do": [
+            "Collect actual against planned arrival dates for recent shipments.",
+            "Ask the LLM to summarise them: the average delay and the spread, with the odd cases.",
+            "Enter the new lead time and variability in the planning tool, and re-run safety stock for key products.",
+            "Tell sales and customers a range, not one date."
+          ],
+          "llm": [
+            "Reads shipment records and summarises delays: average, range and unusual cases.",
+            "Explains the change in plain language for sales and management."
+          ],
+          "gen": [
+            "Drafts the what-if cases for safety stock for you to check.",
+            "Drafts the update to sales with date ranges.",
+            "Drafts the short note for management on cash tied up in stock."
+          ],
+          "keep": "The numbers in the planning system. The tool calculates, you approve, and you check every figure the AI gives.",
+          "learn": "Lead time is a range, not a number. AI helps you read the data and explain it. The planning tool does the maths.",
+          "pr": [
+            "Here are 20 recent shipments with planned and actual arrival dates [paste]. Show the average delay, the earliest and latest, and which ones are odd. Do not estimate anything that is not in the data.",
+            "Explain in plain language, for sales, why lead times are now less predictable and what range we should quote."
+          ]
+        }
+      },
+      "svc": {
+        "role": "Customer service",
+        "question": "Retailers ask whether stock arrives before the season. Your planner says the best case is 4 weeks and the worst case 8, and the season starts in 6 weeks. Sales wants you to promise 5 weeks. What first?",
+        "options": [
+          {
+            "text": "Ask the AI to rank retailers by order size and importance for the season, and call the biggest ones first.",
+            "verdict": "Sensible, with a catch",
+            "point_of_view": "Priority view",
+            "why": "A fair way to use your time. It does not change what you can say, so the calls still need the range and the facts."
+          },
+          {
+            "text": "Promise 5 weeks, the middle of the range, because it sounds credible and it keeps the orders coming in.",
+            "verdict": "Tempting, but it backfires",
+            "point_of_view": "Sales view",
+            "why": "A single date inside a wide range is a bet. If it slips, retailers lose shelf space on your word."
+          },
+          {
+            "text": "Wait until the planner narrows the range down before replying to anyone, so that you do not have to correct yourself.",
+            "verdict": "Tempting, but it backfires",
+            "point_of_view": "Waiting view",
+            "why": "Silence pushes retailers to other suppliers. A short holding reply with the range and a next-update date costs nothing."
+          },
+          {
+            "text": "Share the range and what it depends on, promise a next-update date, and ask about a first partial delivery.",
+            "verdict": "Strongest first move",
+            "point_of_view": "Honest view",
+            "why": "Retailers can plan around a range and a date for the next news. The partial delivery is a real option to offer if the planner can confirm it."
+          },
+          {
+            "text": "Offer retailers who may miss the season the option to cancel without any penalty, to show goodwill and respect.",
+            "verdict": "Sensible, with a catch",
+            "point_of_view": "Goodwill view",
+            "why": "Shows respect, and may be right for a few. But it is a commercial decision for sales and finance, and it can lose orders you could still have kept."
+          }
+        ],
+        "playbook": {
+          "do": [
+            "Ask the planner for the range and what it depends on.",
+            "Ask the LLM to sort retailer emails by question and by importance.",
+            "Ask GenAI to draft replies with the range, the dependency and the next update date.",
+            "Check with sales before offering anything extra, such as partial deliveries or cancellation options."
+          ],
+          "llm": [
+            "Groups retailer emails by question and by order size.",
+            "Reads the planner’s note and turns it into plain wording."
+          ],
+          "gen": [
+            "Drafts the replies with a date range.",
+            "Drafts a short script for calls to the biggest retailers.",
+            "Drafts the question to the planner about partial deliveries."
+          ],
+          "keep": "Every date, and every offer to retailers, which sales or finance approve.",
+          "learn": "Give a range and a date for the next update. A precise-sounding promise costs more when it slips.",
+          "pr": [
+            "Here is the planner’s note [paste] and 15 retailer emails [paste]. Group the emails by question and tell me the five most common.",
+            "Write a short, honest email to a retailer: the arrival is between 4 and 8 weeks away, here is what it depends on, and we will update on [date]. Do not promise a date."
+          ]
+        }
+      }
+    }
+  },
+  "quizzes": {
+    "rhine": [
+      {
+        "question": "A barge operator says the Kaub gauge is at a record low. What does this number mainly tell you?",
+        "correct_answer": "Barges must load much less or stop, so each trip carries less cargo.",
+        "wrong_answers": [
+          "Rail and truck prices have dropped, so you can switch cheaply right now.",
+          "The river will recover within a few days, so waiting is the safe choice.",
+          "Barge cargo is banned by law until the level rises again on the river."
+        ],
+        "explanation": "Low water limits how deep a barge can sit, so loads shrink or trips stop. The number says nothing about when the river recovers, and extra demand for rail and truck pushes prices up, not down."
+      },
+      {
+        "question": "Which statement about Incoterms and delay is correct?",
+        "correct_answer": "An Incoterm sets risk and transport cost. The contract sets who pays for delay damage.",
+        "wrong_answers": [
+          "Under DAP the seller always pays for every delay that happens on the way to the buyer’s named place.",
+          "Under FOB the buyer is automatically protected if an inland waterway has to close down.",
+          "Incoterms decide the penalty for late delivery, so a contract clause is not needed."
+        ],
+        "explanation": "Incoterms 2020 split the tasks, costs and risk of delivery. Penalties, force majeure and delay damages belong in the sales contract."
+      },
+      {
+        "question": "An LLM reads a carrier email and says: ‘rail slots held until 16:00’. What do you do?",
+        "correct_answer": "Check the original email for the time and the conditions before you act on it.",
+        "wrong_answers": [
+          "Act at once, because LLMs copy times and numbers out of a text without error.",
+          "Ask the LLM the same question again, and act if both answers agree with each other.",
+          "Ignore it, because an LLM cannot be trusted to read an email at all."
+        ],
+        "explanation": "LLMs read well, but they can misread or fill a gap. Asking again is not a check, the source is. A deadline is worth ten seconds of verification."
+      },
+      {
+        "question": "Which job should stay with the planning system rather than the LLM?",
+        "correct_answer": "Calculating the stock-out day from stock and demand figures.",
+        "wrong_answers": [
+          "Pulling the force majeure clause out of a long supplier contract.",
+          "Summarising five carrier emails into one comparison table.",
+          "Drafting a customer notice with an honest range of dates."
+        ],
+        "explanation": "Systems calculate. LLMs read and write. An LLM can explain a calculation, but the number should come from the ERP or planning tool, where it can be checked."
+      },
+      {
+        "question": "Which statement is supported by the real reports on this page?",
+        "correct_answer": "Covestro and BASF declared force majeure on some products, and Evonik moved freight to rail and road.",
+        "wrong_answers": [
+          "BASF used generative AI to reroute its barges and so avoided the worst of the low-water delays in August.",
+          "The Kaub gauge fell to 60 cm, which is a normal reading for a summer month.",
+          "Rail capacity stayed unlimited during the low water, so no customer in Germany felt any delay at all."
+        ],
+        "explanation": "The Reuters summary reports a record low of 6 cm and the force majeure declarations. No public report says BASF or Covestro used GenAI here, so that part of the Lab is illustrative."
+      }
+    ],
+    "port": [
+      {
+        "question": "How long were the two ver.di warning strikes in the real reports on this page?",
+        "correct_answer": "24 hours on 17 August, then 48 hours announced for 2 to 4 September.",
+        "wrong_answers": [
+          "48 hours on 17 August, then 24 hours announced for 2 to 4 September at the main ports.",
+          "One full week in August, then a second full week in September.",
+          "24 hours on 17 August, then an open-ended strike from 2 September."
+        ],
+        "explanation": "The union called a 24-hour warning strike from the night shift on 17 August, then announced a 48-hour strike for 2 to 4 September."
+      },
+      {
+        "question": "The tracking tool says ‘in transit’ for containers waiting at the port. You ask an AI to write replies from it. What happens?",
+        "correct_answer": "It writes confident, well-worded replies that repeat the wrong status.",
+        "wrong_answers": [
+          "It notices that the status looks wrong and corrects it automatically.",
+          "It refuses to answer, because the data it was given looks incomplete to it.",
+          "It writes vague replies, so customers never notice any error at all."
+        ],
+        "explanation": "An AI works with the data you give it. A fluent reply built on a wrong status is the most dangerous kind, because it reads as reliable."
+      },
+      {
+        "question": "A supplier delivered FOB Hamburg and the containers are on board a ship that waits for a berth. Who bears the risk of loss or damage?",
+        "correct_answer": "The buyer, because under FOB the risk passes once the goods are on board.",
+        "wrong_answers": [
+          "The seller, because the goods have not yet arrived at the buyer’s site.",
+          "The port, because the ship is waiting inside its own terminal area.",
+          "Nobody, until the containers have been unloaded and placed onto the quay by the terminal."
+        ],
+        "explanation": "Under FOB in Incoterms 2020 the risk passes to the buyer when the goods are on board the vessel. For containers, FCA is usually the better fit."
+      },
+      {
+        "question": "A dock plan from an AI is based on today’s arrival dates. What is the main risk of publishing it as final?",
+        "correct_answer": "Dates may move after the strike, so the plan breaks and promises slots you cannot keep.",
+        "wrong_answers": [
+          "The plan may be written in a style that the haulage firms and drivers cannot easily read or follow.",
+          "Dock plans written with an AI are not allowed in German warehouses.",
+          "The plan takes too long to produce to be of any use during a crisis."
+        ],
+        "explanation": "A plan is only as firm as its inputs. Publish ranges and firm them up as ships clear. Also check shift rules, which the AI may not know."
+      },
+      {
+        "question": "You receive 200 customer emails. Which use of an LLM is the safest and most useful?",
+        "correct_answer": "Group them by order and question, then reply from a checked status list.",
+        "wrong_answers": [
+          "Let it send replies to the 20 simplest questions automatically, to save time.",
+          "Let it guess delivery dates from the shipping lines’ public websites.",
+          "Let it delete duplicate emails so that the team sees less work to do."
+        ],
+        "explanation": "Grouping saves time and keeps people in charge. Even simple answers depend on a status you have checked, and deleting emails can lose a real complaint."
+      }
+    ],
+    "chips": [
+      {
+        "question": "Why can one small chip stop a whole car line?",
+        "correct_answer": "Carmakers rarely buy it directly, so the risk hides in lower tiers until parts stop.",
+        "wrong_answers": [
+          "It is the most expensive component in a car, so stocks of it are always kept very small.",
+          "The car’s software cannot run without that exact brand of chip inside it.",
+          "Chips are only made in one country, so any dispute stops them all."
+        ],
+        "explanation": "Visibility ends at the first tier. One missing part in a tier-2 or tier-3 supplier can stop a final assembly line."
+      },
+      {
+        "question": "A broker offers chips with a certificate of conformity but no trace to the maker. What is the main danger?",
+        "correct_answer": "They may be counterfeit or untraceable, which is a safety and legal risk in cars.",
+        "wrong_answers": [
+          "The price will certainly be higher than the price that the maker would have charged you.",
+          "Brokers are not allowed to sell electronic parts to buyers in Germany.",
+          "The chips will probably arrive later than the broker promised on the phone."
+        ],
+        "explanation": "Without a trace to the manufacturer, a certificate proves little. In safety-relevant parts a counterfeit chip can mean a recall and legal liability."
+      },
+      {
+        "question": "An LLM scans 500 BOM files and lists 40 products with the chip. What next, before you warn customers?",
+        "correct_answer": "Have engineering check the key items, because variants can hide products the scan missed.",
+        "wrong_answers": [
+          "Send the list as it is, since a very long list means that the scan must have been thorough.",
+          "Ask the LLM to confirm its own list, and send it if the two lists agree.",
+          "Wait until the chip maker confirms in writing which of your products use that particular chip."
+        ],
+        "explanation": "BOMs name the same part in different ways. A scan finds many matches quickly, but engineering confirms the list before customers see it."
+      },
+      {
+        "question": "Which decision should always stay with a person in this scenario?",
+        "correct_answer": "Approving a replacement part for a product.",
+        "wrong_answers": [
+          "Summarising supplier emails about the export stop.",
+          "Drafting the warning to affected customers.",
+          "Finding similar parts in the part database."
+        ],
+        "explanation": "AI can find and draft. Part approval carries safety and legal responsibility, so engineering signs it."
+      },
+      {
+        "question": "Which statement matches the real report on this page?",
+        "correct_answer": "China banned exports of Nexperia’s finished products, and Bosch said it was struggling at sites.",
+        "wrong_answers": [
+          "The Dutch government sold Nexperia to Bosch, which ended the dispute between the two countries.",
+          "Volkswagen confirmed that its plants would stop for at least a month.",
+          "China banned all chip exports worldwide, which hit every carmaker in Europe equally hard."
+        ],
+        "explanation": "The report says China banned exports of Nexperia’s finished products after the Dutch government took control. Bosch said it was struggling, and Volkswagen said short-term impacts could not be ruled out."
+      }
+    ],
+    "cyber": [
+      {
+        "question": "Why did a supplier such as Eberspächer stop a plant when it was not itself attacked?",
+        "correct_answer": "Its customer could not take parts, so it had no orders and no way to deliver.",
+        "wrong_answers": [
+          "Its own systems were infected through a link to the customer’s network.",
+          "A regulator ordered all suppliers of the carmaker to halt production until the attack was over.",
+          "It could no longer buy raw material once the attack became public."
+        ],
+        "explanation": "The attack hit the customer. The supplier still had parts, trucks and people, but no orders and nowhere to deliver."
+      },
+      {
+        "question": "An email from your customer is perfectly written and looks real. What does that prove?",
+        "correct_answer": "Nothing. Attackers also use AI to write convincing emails, so verify by another channel.",
+        "wrong_answers": [
+          "That it is genuine, because attackers usually make spelling mistakes and write in poor, awkward language.",
+          "That it is safe, as long as the email carries no attachment.",
+          "That your email filter has already checked it and found it safe."
+        ],
+        "explanation": "Good writing is no longer a sign of a real sender. Check by phone, on a number from your own records."
+      },
+      {
+        "question": "May an AI assistant log in to a compromised customer portal to rebook delivery slots?",
+        "correct_answer": "No. Never give AI tools access to compromised systems. People act through agreed channels.",
+        "wrong_answers": [
+          "Yes, if it only has read access and you review each step it takes.",
+          "Yes, if the customer’s IT team agrees to it by email.",
+          "Yes, because it is much faster than a person, and delivery slots are easy to undo later if they are wrong."
+        ],
+        "explanation": "A compromised system may be watched by the attacker, and an agent acting on it can spread damage. An email approval may itself be fake."
+      },
+      {
+        "question": "In the first days of the incident, which source is the most reliable for what is happening at the customer?",
+        "correct_answer": "A phone call to a known contact, written up and shared internally.",
+        "wrong_answers": [
+          "An AI summary of what is being said online about the incident.",
+          "Order and delivery messages that still arrive from the customer’s systems.",
+          "Posts from other suppliers on social media and in industry groups."
+        ],
+        "explanation": "Direct contact with someone you know is the best evidence. Online summaries and automated messages can be wrong or planted."
+      },
+      {
+        "question": "The real shutdown lasted close to a month. What does that change in your plan?",
+        "correct_answer": "Plan for scenarios of days, weeks and a month or more, and delay orders by lead time.",
+        "wrong_answers": [
+          "Assume it will end within about a week, because most outages of this kind turn out to be short.",
+          "Cancel all purchase orders at once to protect cash.",
+          "Wait for the customer’s new systems before planning anything at all."
+        ],
+        "explanation": "You cannot know the length, so plan for several scenarios. Pause what restarts quickly, and protect what has a long lead time."
+      }
+    ],
+    "redsea": [
+      {
+        "question": "According to the reports on this page, what happened in February 2026?",
+        "correct_answer": "Maersk diverted selected services around the Cape again, and Hapag-Lloyd did the same for IMX.",
+        "wrong_answers": [
+          "Maersk and Hapag-Lloyd both moved all of their services back through the Suez Canal in February.",
+          "Maersk stopped all Asia to Europe sailings until the Red Sea had fully reopened to shipping.",
+          "Hapag-Lloyd kept the Suez route and added a surcharge on all of its Asia to Europe services."
+        ],
+        "explanation": "Less than a month after limited Red Sea transits restarted, Maersk diverted selected services back around the Cape, and Hapag-Lloyd announced the same for its IMX service."
+      },
+      {
+        "question": "You buy FOB Shanghai and carriers sail around the Cape. Who can change the carrier or route for the sea leg?",
+        "correct_answer": "You, the buyer, because under FOB you hold the main freight contract.",
+        "wrong_answers": [
+          "The supplier, because it knows the factory and the port best of all the parties involved.",
+          "Customs in Hamburg, which sets the route for every import shipment.",
+          "Nobody can, because the route is fixed once the goods are on board."
+        ],
+        "explanation": "Under FOB the seller delivers on board the vessel at the port of shipment. The buyer contracts and pays for the main carriage, so the buyer can change it."
+      },
+      {
+        "question": "Lead times are longer and less predictable. What must you update for safety stock?",
+        "correct_answer": "Both the average lead time and how much it varies.",
+        "wrong_answers": [
+          "Only the average, because variation evens out over a year.",
+          "Only the demand forecast, since lead time is a supplier matter.",
+          "Nothing, until carriers publish a stable schedule again."
+        ],
+        "explanation": "Safety stock protects against variation. If the spread of lead times grows, the buffer must grow with it, even if the average stays the same."
+      },
+      {
+        "question": "You ask an LLM: ‘What will the new lead time be?’ and give it no data. How should you treat the answer?",
+        "correct_answer": "As a guess. Use carrier dates and actual arrivals, and let the LLM help summarise them.",
+        "wrong_answers": [
+          "As a forecast, because LLMs are trained on very large amounts of shipping and carrier data.",
+          "As reliable, if the LLM gives its answer as a range of days.",
+          "As reliable, if you ask three times and it gives the same answer."
+        ],
+        "explanation": "An LLM has no view of today’s carrier schedules unless you give it. Repeating the same guess does not make it data."
+      },
+      {
+        "question": "When is air freight a sensible response to the detour?",
+        "correct_answer": "For a few light, valuable, urgent items where a day of delay costs more than the freight.",
+        "wrong_answers": [
+          "For all bulky parts, so that they avoid the long sea route around Africa completely.",
+          "Never, because air freight is always a worse choice than sea freight.",
+          "Whenever the AI suggests it, since an AI always knows the current rates for air freight cargo."
+        ],
+        "explanation": "Air freight is expensive per kilo. It pays off only for a small part of the range, where lost sales per day exceed the extra cost."
+      }
+    ]
+  },
+  "incoterms": {
+    "EXW": {
+      "full": "Ex Works",
+      "T": 0,
+      "carr": "b",
+      "exp": "b",
+      "ins": "No duty to insure",
+      "unl": "b",
+      "imp": "b",
+      "modes": "Any mode",
+      "watch": "The buyer must clear the goods for export. That often surprises first-time buyers."
+    },
+    "FCA": {
+      "full": "Free Carrier",
+      "T": 1,
+      "carr": "b",
+      "exp": "s",
+      "ins": "No duty to insure",
+      "unl": "b",
+      "imp": "b",
+      "modes": "Any mode",
+      "watch": "Often the better choice for containers. The seller hands the goods to the buyer’s carrier at the named place."
+    },
+    "FOB": {
+      "full": "Free On Board",
+      "T": 1,
+      "carr": "b",
+      "exp": "s",
+      "ins": "No duty to insure",
+      "unl": "b",
+      "imp": "b",
+      "modes": "Sea and inland waterway only",
+      "watch": "Risk passes when the goods are on board the vessel. For containers, FCA is usually the better fit."
+    },
+    "CIF": {
+      "full": "Cost, Insurance and Freight",
+      "T": 1,
+      "carr": "s",
+      "exp": "s",
+      "ins": "Seller (minimum cover)",
+      "unl": "b",
+      "imp": "b",
+      "modes": "Sea and inland waterway only",
+      "watch": "The seller pays freight and insurance, but the risk passes to the buyer once the goods are on board. The buyer would then claim under that insurance."
+    },
+    "DAP": {
+      "full": "Delivered at Place",
+      "T": 3,
+      "carr": "s",
+      "exp": "s",
+      "ins": "No duty to insure",
+      "unl": "b",
+      "imp": "b",
+      "modes": "Any mode",
+      "watch": "The seller delivers to the named place, ready for unloading. Unloading and import clearance are the buyer’s."
+    },
+    "DPU": {
+      "full": "Delivered at Place Unloaded",
+      "T": 4,
+      "carr": "s",
+      "exp": "s",
+      "ins": "No duty to insure",
+      "unl": "s",
+      "imp": "b",
+      "modes": "Any mode",
+      "watch": "The only rule where the seller must unload. Check the seller can really unload at that place."
+    },
+    "DDP": {
+      "full": "Delivered Duty Paid",
+      "T": 3,
+      "carr": "s",
+      "exp": "s",
+      "ins": "No duty to insure",
+      "unl": "b",
+      "imp": "s",
+      "modes": "Any mode",
+      "watch": "The most the seller can owe. It includes import clearance, duties and taxes."
+    }
+  },
+  "faq": [
+    [
+      "What is the difference between an LLM and generative AI?",
+      "An LLM is a model that understands and writes language. Generative AI is the wider group of models that create new content, such as text, images or plans. An LLM is one kind of generative AI. Predictive AI is different: it forecasts a number, such as next month’s demand."
+    ],
+    [
+      "Is Excel or SAP an LLM?",
+      "No. Excel and SAP are tools that store records and calculate. Copilot in Excel and SAP Joule are LLM-based assistants added on top of them. The tools stay the system of record."
+    ],
+    [
+      "Under DAP, who bears the risk if the Rhine closes?",
+      "Under DAP the seller bears the risk of loss or damage until the goods arrive at the named place, ready for unloading. Who pays for the delay itself depends on the sales contract and its force majeure clause, not on the Incoterm."
+    ],
+    [
+      "How can a planner use AI tomorrow?",
+      "Paste a stock report and open orders, ask which orders may run short and why, then check the answer in your planning system. Let AI draft, let the system calculate, and you approve."
+    ],
+    [
+      "What should I never give an AI?",
+      "Do not share confidential data with public tools, do not let it book or pay on its own, and do not accept its numbers without checking them."
+    ]
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "rhine": [
+    {
+      "question": "A barge operator says the Kaub gauge is at a record low. What does this number mainly tell you?",
+      "correct_answer": "Barges must load much less or stop, so each trip carries less cargo.",
+      "wrong_answers": [
+        "Rail and truck prices have dropped, so you can switch cheaply right now.",
+        "The river will recover within a few days, so waiting is the safe choice.",
+        "Barge cargo is banned by law until the level rises again on the river."
+      ],
+      "explanation": "Low water limits how deep a barge can sit, so loads shrink or trips stop. The number says nothing about when the river recovers, and extra demand for rail and truck pushes prices up, not down."
+    },
+    {
+      "question": "Which statement about Incoterms and delay is correct?",
+      "correct_answer": "An Incoterm sets risk and transport cost. The contract sets who pays for delay damage.",
+      "wrong_answers": [
+        "Under DAP the seller always pays for every delay that happens on the way to the buyer’s named place.",
+        "Under FOB the buyer is automatically protected if an inland waterway has to close down.",
+        "Incoterms decide the penalty for late delivery, so a contract clause is not needed."
+      ],
+      "explanation": "Incoterms 2020 split the tasks, costs and risk of delivery. Penalties, force majeure and delay damages belong in the sales contract."
+    },
+    {
+      "question": "An LLM reads a carrier email and says: ‘rail slots held until 16:00’. What do you do?",
+      "correct_answer": "Check the original email for the time and the conditions before you act on it.",
+      "wrong_answers": [
+        "Act at once, because LLMs copy times and numbers out of a text without error.",
+        "Ask the LLM the same question again, and act if both answers agree with each other.",
+        "Ignore it, because an LLM cannot be trusted to read an email at all."
+      ],
+      "explanation": "LLMs read well, but they can misread or fill a gap. Asking again is not a check, the source is. A deadline is worth ten seconds of verification."
+    },
+    {
+      "question": "Which job should stay with the planning system rather than the LLM?",
+      "correct_answer": "Calculating the stock-out day from stock and demand figures.",
+      "wrong_answers": [
+        "Pulling the force majeure clause out of a long supplier contract.",
+        "Summarising five carrier emails into one comparison table.",
+        "Drafting a customer notice with an honest range of dates."
+      ],
+      "explanation": "Systems calculate. LLMs read and write. An LLM can explain a calculation, but the number should come from the ERP or planning tool, where it can be checked."
+    },
+    {
+      "question": "Which statement is supported by the real reports on this page?",
+      "correct_answer": "Covestro and BASF declared force majeure on some products, and Evonik moved freight to rail and road.",
+      "wrong_answers": [
+        "BASF used generative AI to reroute its barges and so avoided the worst of the low-water delays in August.",
+        "The Kaub gauge fell to 60 cm, which is a normal reading for a summer month.",
+        "Rail capacity stayed unlimited during the low water, so no customer in Germany felt any delay at all."
+      ],
+      "explanation": "The Reuters summary reports a record low of 6 cm and the force majeure declarations. No public report says BASF or Covestro used GenAI here, so that part of the Lab is illustrative."
+    }
+  ],
+  "port": [
+    {
+      "question": "How long were the two ver.di warning strikes in the real reports on this page?",
+      "correct_answer": "24 hours on 17 August, then 48 hours announced for 2 to 4 September.",
+      "wrong_answers": [
+        "48 hours on 17 August, then 24 hours announced for 2 to 4 September at the main ports.",
+        "One full week in August, then a second full week in September.",
+        "24 hours on 17 August, then an open-ended strike from 2 September."
+      ],
+      "explanation": "The union called a 24-hour warning strike from the night shift on 17 August, then announced a 48-hour strike for 2 to 4 September."
+    },
+    {
+      "question": "The tracking tool says ‘in transit’ for containers waiting at the port. You ask an AI to write replies from it. What happens?",
+      "correct_answer": "It writes confident, well-worded replies that repeat the wrong status.",
+      "wrong_answers": [
+        "It notices that the status looks wrong and corrects it automatically.",
+        "It refuses to answer, because the data it was given looks incomplete to it.",
+        "It writes vague replies, so customers never notice any error at all."
+      ],
+      "explanation": "An AI works with the data you give it. A fluent reply built on a wrong status is the most dangerous kind, because it reads as reliable."
+    },
+    {
+      "question": "A supplier delivered FOB Hamburg and the containers are on board a ship that waits for a berth. Who bears the risk of loss or damage?",
+      "correct_answer": "The buyer, because under FOB the risk passes once the goods are on board.",
+      "wrong_answers": [
+        "The seller, because the goods have not yet arrived at the buyer’s site.",
+        "The port, because the ship is waiting inside its own terminal area.",
+        "Nobody, until the containers have been unloaded and placed onto the quay by the terminal."
+      ],
+      "explanation": "Under FOB in Incoterms 2020 the risk passes to the buyer when the goods are on board the vessel. For containers, FCA is usually the better fit."
+    },
+    {
+      "question": "A dock plan from an AI is based on today’s arrival dates. What is the main risk of publishing it as final?",
+      "correct_answer": "Dates may move after the strike, so the plan breaks and promises slots you cannot keep.",
+      "wrong_answers": [
+        "The plan may be written in a style that the haulage firms and drivers cannot easily read or follow.",
+        "Dock plans written with an AI are not allowed in German warehouses.",
+        "The plan takes too long to produce to be of any use during a crisis."
+      ],
+      "explanation": "A plan is only as firm as its inputs. Publish ranges and firm them up as ships clear. Also check shift rules, which the AI may not know."
+    },
+    {
+      "question": "You receive 200 customer emails. Which use of an LLM is the safest and most useful?",
+      "correct_answer": "Group them by order and question, then reply from a checked status list.",
+      "wrong_answers": [
+        "Let it send replies to the 20 simplest questions automatically, to save time.",
+        "Let it guess delivery dates from the shipping lines’ public websites.",
+        "Let it delete duplicate emails so that the team sees less work to do."
+      ],
+      "explanation": "Grouping saves time and keeps people in charge. Even simple answers depend on a status you have checked, and deleting emails can lose a real complaint."
+    }
+  ],
+  "chips": [
+    {
+      "question": "Why can one small chip stop a whole car line?",
+      "correct_answer": "Carmakers rarely buy it directly, so the risk hides in lower tiers until parts stop.",
+      "wrong_answers": [
+        "It is the most expensive component in a car, so stocks of it are always kept very small.",
+        "The car’s software cannot run without that exact brand of chip inside it.",
+        "Chips are only made in one country, so any dispute stops them all."
+      ],
+      "explanation": "Visibility ends at the first tier. One missing part in a tier-2 or tier-3 supplier can stop a final assembly line."
+    },
+    {
+      "question": "A broker offers chips with a certificate of conformity but no trace to the maker. What is the main danger?",
+      "correct_answer": "They may be counterfeit or untraceable, which is a safety and legal risk in cars.",
+      "wrong_answers": [
+        "The price will certainly be higher than the price that the maker would have charged you.",
+        "Brokers are not allowed to sell electronic parts to buyers in Germany.",
+        "The chips will probably arrive later than the broker promised on the phone."
+      ],
+      "explanation": "Without a trace to the manufacturer, a certificate proves little. In safety-relevant parts a counterfeit chip can mean a recall and legal liability."
+    },
+    {
+      "question": "An LLM scans 500 BOM files and lists 40 products with the chip. What next, before you warn customers?",
+      "correct_answer": "Have engineering check the key items, because variants can hide products the scan missed.",
+      "wrong_answers": [
+        "Send the list as it is, since a very long list means that the scan must have been thorough.",
+        "Ask the LLM to confirm its own list, and send it if the two lists agree.",
+        "Wait until the chip maker confirms in writing which of your products use that particular chip."
+      ],
+      "explanation": "BOMs name the same part in different ways. A scan finds many matches quickly, but engineering confirms the list before customers see it."
+    },
+    {
+      "question": "Which decision should always stay with a person in this scenario?",
+      "correct_answer": "Approving a replacement part for a product.",
+      "wrong_answers": [
+        "Summarising supplier emails about the export stop.",
+        "Drafting the warning to affected customers.",
+        "Finding similar parts in the part database."
+      ],
+      "explanation": "AI can find and draft. Part approval carries safety and legal responsibility, so engineering signs it."
+    },
+    {
+      "question": "Which statement matches the real report on this page?",
+      "correct_answer": "China banned exports of Nexperia’s finished products, and Bosch said it was struggling at sites.",
+      "wrong_answers": [
+        "The Dutch government sold Nexperia to Bosch, which ended the dispute between the two countries.",
+        "Volkswagen confirmed that its plants would stop for at least a month.",
+        "China banned all chip exports worldwide, which hit every carmaker in Europe equally hard."
+      ],
+      "explanation": "The report says China banned exports of Nexperia’s finished products after the Dutch government took control. Bosch said it was struggling, and Volkswagen said short-term impacts could not be ruled out."
+    }
+  ],
+  "cyber": [
+    {
+      "question": "Why did a supplier such as Eberspächer stop a plant when it was not itself attacked?",
+      "correct_answer": "Its customer could not take parts, so it had no orders and no way to deliver.",
+      "wrong_answers": [
+        "Its own systems were infected through a link to the customer’s network.",
+        "A regulator ordered all suppliers of the carmaker to halt production until the attack was over.",
+        "It could no longer buy raw material once the attack became public."
+      ],
+      "explanation": "The attack hit the customer. The supplier still had parts, trucks and people, but no orders and nowhere to deliver."
+    },
+    {
+      "question": "An email from your customer is perfectly written and looks real. What does that prove?",
+      "correct_answer": "Nothing. Attackers also use AI to write convincing emails, so verify by another channel.",
+      "wrong_answers": [
+        "That it is genuine, because attackers usually make spelling mistakes and write in poor, awkward language.",
+        "That it is safe, as long as the email carries no attachment.",
+        "That your email filter has already checked it and found it safe."
+      ],
+      "explanation": "Good writing is no longer a sign of a real sender. Check by phone, on a number from your own records."
+    },
+    {
+      "question": "May an AI assistant log in to a compromised customer portal to rebook delivery slots?",
+      "correct_answer": "No. Never give AI tools access to compromised systems. People act through agreed channels.",
+      "wrong_answers": [
+        "Yes, if it only has read access and you review each step it takes.",
+        "Yes, if the customer’s IT team agrees to it by email.",
+        "Yes, because it is much faster than a person, and delivery slots are easy to undo later if they are wrong."
+      ],
+      "explanation": "A compromised system may be watched by the attacker, and an agent acting on it can spread damage. An email approval may itself be fake."
+    },
+    {
+      "question": "In the first days of the incident, which source is the most reliable for what is happening at the customer?",
+      "correct_answer": "A phone call to a known contact, written up and shared internally.",
+      "wrong_answers": [
+        "An AI summary of what is being said online about the incident.",
+        "Order and delivery messages that still arrive from the customer’s systems.",
+        "Posts from other suppliers on social media and in industry groups."
+      ],
+      "explanation": "Direct contact with someone you know is the best evidence. Online summaries and automated messages can be wrong or planted."
+    },
+    {
+      "question": "The real shutdown lasted close to a month. What does that change in your plan?",
+      "correct_answer": "Plan for scenarios of days, weeks and a month or more, and delay orders by lead time.",
+      "wrong_answers": [
+        "Assume it will end within about a week, because most outages of this kind turn out to be short.",
+        "Cancel all purchase orders at once to protect cash.",
+        "Wait for the customer’s new systems before planning anything at all."
+      ],
+      "explanation": "You cannot know the length, so plan for several scenarios. Pause what restarts quickly, and protect what has a long lead time."
+    }
+  ],
+  "redsea": [
+    {
+      "question": "According to the reports on this page, what happened in February 2026?",
+      "correct_answer": "Maersk diverted selected services around the Cape again, and Hapag-Lloyd did the same for IMX.",
+      "wrong_answers": [
+        "Maersk and Hapag-Lloyd both moved all of their services back through the Suez Canal in February.",
+        "Maersk stopped all Asia to Europe sailings until the Red Sea had fully reopened to shipping.",
+        "Hapag-Lloyd kept the Suez route and added a surcharge on all of its Asia to Europe services."
+      ],
+      "explanation": "Less than a month after limited Red Sea transits restarted, Maersk diverted selected services back around the Cape, and Hapag-Lloyd announced the same for its IMX service."
+    },
+    {
+      "question": "You buy FOB Shanghai and carriers sail around the Cape. Who can change the carrier or route for the sea leg?",
+      "correct_answer": "You, the buyer, because under FOB you hold the main freight contract.",
+      "wrong_answers": [
+        "The supplier, because it knows the factory and the port best of all the parties involved.",
+        "Customs in Hamburg, which sets the route for every import shipment.",
+        "Nobody can, because the route is fixed once the goods are on board."
+      ],
+      "explanation": "Under FOB the seller delivers on board the vessel at the port of shipment. The buyer contracts and pays for the main carriage, so the buyer can change it."
+    },
+    {
+      "question": "Lead times are longer and less predictable. What must you update for safety stock?",
+      "correct_answer": "Both the average lead time and how much it varies.",
+      "wrong_answers": [
+        "Only the average, because variation evens out over a year.",
+        "Only the demand forecast, since lead time is a supplier matter.",
+        "Nothing, until carriers publish a stable schedule again."
+      ],
+      "explanation": "Safety stock protects against variation. If the spread of lead times grows, the buffer must grow with it, even if the average stays the same."
+    },
+    {
+      "question": "You ask an LLM: ‘What will the new lead time be?’ and give it no data. How should you treat the answer?",
+      "correct_answer": "As a guess. Use carrier dates and actual arrivals, and let the LLM help summarise them.",
+      "wrong_answers": [
+        "As a forecast, because LLMs are trained on very large amounts of shipping and carrier data.",
+        "As reliable, if the LLM gives its answer as a range of days.",
+        "As reliable, if you ask three times and it gives the same answer."
+      ],
+      "explanation": "An LLM has no view of today’s carrier schedules unless you give it. Repeating the same guess does not make it data."
+    },
+    {
+      "question": "When is air freight a sensible response to the detour?",
+      "correct_answer": "For a few light, valuable, urgent items where a day of delay costs more than the freight.",
+      "wrong_answers": [
+        "For all bulky parts, so that they avoid the long sea route around Africa completely.",
+        "Never, because air freight is always a worse choice than sea freight.",
+        "Whenever the AI suggests it, since an AI always knows the current rates for air freight cargo."
+      ],
+      "explanation": "Air freight is expensive per kilo. It pays off only for a small part of the range, where lost sales per day exceed the extra cost."
+    }
+  ]
+}

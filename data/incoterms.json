@@ -1,0 +1,90 @@
+{
+  "journey_steps": [
+    "Seller’s site",
+    "Handed to carrier or on board",
+    "On the way (barge or ship)",
+    "Named place of arrival",
+    "Unloaded",
+    "Buyer’s site"
+  ],
+  "terms": {
+    "EXW": {
+      "full": "Ex Works",
+      "T": 0,
+      "carr": "b",
+      "exp": "b",
+      "ins": "No duty to insure",
+      "unl": "b",
+      "imp": "b",
+      "modes": "Any mode",
+      "watch": "The buyer must clear the goods for export. That often surprises first-time buyers."
+    },
+    "FCA": {
+      "full": "Free Carrier",
+      "T": 1,
+      "carr": "b",
+      "exp": "s",
+      "ins": "No duty to insure",
+      "unl": "b",
+      "imp": "b",
+      "modes": "Any mode",
+      "watch": "Often the better choice for containers. The seller hands the goods to the buyer’s carrier at the named place."
+    },
+    "FOB": {
+      "full": "Free On Board",
+      "T": 1,
+      "carr": "b",
+      "exp": "s",
+      "ins": "No duty to insure",
+      "unl": "b",
+      "imp": "b",
+      "modes": "Sea and inland waterway only",
+      "watch": "Risk passes when the goods are on board the vessel. For containers, FCA is usually the better fit."
+    },
+    "CIF": {
+      "full": "Cost, Insurance and Freight",
+      "T": 1,
+      "carr": "s",
+      "exp": "s",
+      "ins": "Seller (minimum cover)",
+      "unl": "b",
+      "imp": "b",
+      "modes": "Sea and inland waterway only",
+      "watch": "The seller pays freight and insurance, but the risk passes to the buyer once the goods are on board. The buyer would then claim under that insurance."
+    },
+    "DAP": {
+      "full": "Delivered at Place",
+      "T": 3,
+      "carr": "s",
+      "exp": "s",
+      "ins": "No duty to insure",
+      "unl": "b",
+      "imp": "b",
+      "modes": "Any mode",
+      "watch": "The seller delivers to the named place, ready for unloading. Unloading and import clearance are the buyer’s."
+    },
+    "DPU": {
+      "full": "Delivered at Place Unloaded",
+      "T": 4,
+      "carr": "s",
+      "exp": "s",
+      "ins": "No duty to insure",
+      "unl": "s",
+      "imp": "b",
+      "modes": "Any mode",
+      "watch": "The only rule where the seller must unload. Check the seller can really unload at that place."
+    },
+    "DDP": {
+      "full": "Delivered Duty Paid",
+      "T": 3,
+      "carr": "s",
+      "exp": "s",
+      "ins": "No duty to insure",
+      "unl": "b",
+      "imp": "s",
+      "modes": "Any mode",
+      "watch": "The most the seller can owe. It includes import clearance, duties and taxes."
+    }
+  },
+  "note": "T = step on the journey where risk passes (0 = seller site). carr/exp/unl/imp: who arranges carriage, export clearance, unloading, import clearance (s = seller, b = buyer)."
+}

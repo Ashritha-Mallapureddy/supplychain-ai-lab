@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What is the difference between an LLM and generative AI?",
+    "answer": "An LLM is a model that understands and writes language. Generative AI is the wider group of models that create new content, such as text, images or plans. An LLM is one kind of generative AI. Predictive AI is different: it forecasts a number, such as next month’s demand."
+  },
+  {
+    "question": "Is Excel or SAP an LLM?",
+    "answer": "No. Excel and SAP are tools that store records and calculate. Copilot in Excel and SAP Joule are LLM-based assistants added on top of them. The tools stay the system of record."
+  },
+  {
+    "question": "Under DAP, who bears the risk if the Rhine closes?",
+    "answer": "Under DAP the seller bears the risk of loss or damage until the goods arrive at the named place, ready for unloading. Who pays for the delay itself depends on the sales contract and its force majeure clause, not on the Incoterm."
+  },
+  {
+    "question": "How can a planner use AI tomorrow?",
+    "answer": "Paste a stock report and open orders, ask which orders may run short and why, then check the answer in your planning system. Let AI draft, let the system calculate, and you approve."
+  },
+  {
+    "question": "What should I never give an AI?",
+    "answer": "Do not share confidential data with public tools, do not let it book or pay on its own, and do not accept its numbers without checking them."
+  }
+]
