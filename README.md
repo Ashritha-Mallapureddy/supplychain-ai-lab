@@ -6,11 +6,9 @@ Ashritha Mallapureddy and Alireza built it for the Digital Supply Chain course. 
 
 ## Open it
 
-The site is `index.html`. On GitHub Pages the address looks like:
+The live app is [https://ashritha-mallapureddy.github.io/supplychain-ai-lab/](https://ashritha-mallapureddy.github.io/supplychain-ai-lab/).
 
-`https://<github-username>.github.io/supplychain-ai-lab/`
-
-That link is the app. Anyone with the link can open it. The GitHub page that shows the source code is not the app.
+Anyone with that link can open it. The repository is [Ashritha-Mallapureddy/supplychain-ai-lab](https://github.com/Ashritha-Mallapureddy/supplychain-ai-lab). The GitHub page that shows the source code is not the app.
 
 On your own computer, open `index.html`, or from this folder run:
 
