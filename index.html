@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SupplyChain AI Lab</title>
+    <meta name="description" content="A practice lab for generative AI and large language models in supply chain roles. Five real German disruptions, Incoterms, and a document search that stays in the browser." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23c2410c'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-size='16' fill='white' font-family='Georgia'%3ES%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="nav">
+        <div class="brand">
+          <div class="mark">S</div>
+          <div>
+            <strong>SupplyChain AI Lab</strong>
+            <span>GenAI and LLMs in the supply chain</span>
+          </div>
+        </div>
+        <nav id="nav-links" aria-label="Lab"></nav>
+        <p class="fine">Ashritha Mallapureddy and Alireza. Digital Supply Chain. Real events are linked. Practice firms are invented. This page does not call a live model.</p>
+      </aside>
+      <div class="workspace">
+        <header class="top">
+          <div>
+            <p class="eyebrow" id="eyebrow"></p>
+            <h1 id="title"></h1>
+          </div>
+          <div class="top-actions">
+            <input id="search" type="search" placeholder="Search" aria-label="Search" />
+            <button id="theme" class="ghost" type="button">Dark</button>
+          </div>
+        </header>
+        <main id="view"></main>
+      </div>
+    </div>
+    <input id="file" class="hidden" type="file" accept=".txt,.md,.csv,.json,text/plain" multiple />
+    <script src="js/map.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
